@@ -670,6 +670,7 @@ window.App = window.App || {};
     const zhAll = zhOf(t);
     return '<div class="recite-head recite-preview-head">' +
         '<button type="button" class="recite-back" data-recite-home>返回</button>' +
+        '<button type="button" class="btn ghost small" data-recite-full="' + esc(t.id) + '">看全文</button>' +
         '<div class="recite-head-main"><h2>' + esc(t.no + ' · ' + t.title) + '</h2>' +
           '<p>' + esc(t.kind) + ' · 共 ' + total + ' 个空位</p></div>' +
       '</div>' +
@@ -706,6 +707,45 @@ window.App = window.App || {};
     $('#recite-session').hidden = true;
     $('#recite-home').innerHTML = previewHtml(t);
     window.scrollTo(0, 0);
+  }
+
+  /* ---------------- 看全文 ---------------- */
+
+  function sampleFilled(t, text) {
+    const circles = App.templates.circles || '';
+    if (!circles) return String(text || '');
+    const map = {};
+    (t.blanks || []).forEach(function (b) {
+      if (b.label) map[b.label] = b.sample || ('[' + (b.name || b.label) + ']');
+    });
+    return String(text || '').replace(new RegExp('[' + circles + ']', 'g'), function (ch) {
+      return map[ch] || ch;
+    });
+  }
+
+  function fullBodyHtml(t, highlight) {
+    const cur = highlight ? currentItem() : null;
+    const curText = cur ? String(cur.fullText || '').replace(/\s+/g, '') : '';
+    return (t.paragraphs || []).map(function (para, pi) {
+      return '<section class="full-para"><h3>第 ' + (pi + 1) + ' 段</h3>' +
+        splitSentences(para).map(function (sentence) {
+          const filled = sampleFilled(t, sentence);
+          const same = curText && String(filled).replace(/\s+/g, '') === curText;
+          return '<p class="full-sent' + (same ? ' is-current' : '') + '">' + esc(filled) + '</p>';
+        }).join('') + '</section>';
+    }).join('') +
+      '<p class="hint">示例内容已填满，方便通读全文；背诵时仍以空位句为准。</p>';
+  }
+
+  function openFull(t, highlight) {
+    if (!t) return;
+    const modal = $('#full-modal');
+    if (!modal) return;
+    $('#full-title').textContent = t.no + ' · ' + t.title;
+    $('#full-body').innerHTML = fullBodyHtml(t, highlight);
+    modal.hidden = false;
+    const cur = modal.querySelector('.full-sent.is-current');
+    if (cur) window.requestAnimationFrame(function () { cur.scrollIntoView({ block: 'center' }); });
   }
 
   function openPeek(no) {
@@ -999,9 +1039,13 @@ window.App = window.App || {};
               : '') +
           '</div>');
 
+    const srcTpl = findTemplate(String(state.collection.id).replace(/^[a-z]+:/, ''));
     $('#recite-session').innerHTML =
       '<div class="recite-head">' +
         '<button type="button" class="btn ghost small" data-recite-home>返回</button>' +
+        (srcTpl
+          ? '<button type="button" class="btn ghost small" data-recite-full="' + esc(srcTpl.id) + '">看全文</button>'
+          : '') +
         '<div class="recite-head-main"><p class="eyebrow">' + esc(item.label) + '</p>' +
           '<h2>' + esc(item.sub) + '</h2></div>' +
         pill(p.fam) +
@@ -1208,6 +1252,12 @@ window.App = window.App || {};
       return;
     }
 
+    const fullBtn = event.target.closest('[data-recite-full]');
+    if (fullBtn) {
+      openFull(findTemplate(fullBtn.dataset.reciteFull), state.view === 'session');
+      return;
+    }
+
     const listBtn = event.target.closest('[data-recite-list]');
     if (listBtn) {
       renderList(findCollection(listBtn.dataset.reciteList));
@@ -1314,6 +1364,15 @@ window.App = window.App || {};
       });
       modal.addEventListener('keydown', function (event) {
         if (event.key === 'Escape') modal.hidden = true;
+      });
+    }
+    const fullModal = $('#full-modal');
+    if (fullModal) {
+      fullModal.addEventListener('click', function (event) {
+        if (event.target === fullModal || event.target.closest('[data-full-close]')) fullModal.hidden = true;
+      });
+      fullModal.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape') fullModal.hidden = true;
       });
     }
     bound = true;

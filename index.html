@@ -14,7 +14,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <link rel="icon" type="image/png" href="assets/icons/icon-192.png">
   <link rel="apple-touch-icon" href="assets/icons/icon-192.png">
-  <link rel="stylesheet" href="assets/styles.css?v=18">
+  <link rel="stylesheet" href="assets/styles.css?v=19">
 </head>
 <body>
   <header class="topbar">
@@ -210,6 +210,17 @@
     </div>
   </div>
 
+  <!-- 看全文 -->
+  <div id="full-modal" class="modal" hidden>
+    <div class="modal-card full-card" role="dialog" aria-modal="true" aria-labelledby="full-title">
+      <div class="modal-head">
+        <h2 id="full-title">全文</h2>
+        <button type="button" class="btn ghost small" data-full-close="1">关闭</button>
+      </div>
+      <div id="full-body" class="full-body"></div>
+    </div>
+  </div>
+
   <!-- 全局状态条 -->
   <div id="statusbar" class="statusbar" hidden>
     <span class="spinner" aria-hidden="true"></span>
@@ -218,21 +229,21 @@
   </div>
 
   <!-- 每次改动静态资源后，把下面的 ?v= 数字加一，避免手机缓存到旧 JS 与新的 HTML 混用 -->
-  <script src="assets/vendor/marked.min.js?v=18"></script>
-  <script src="assets/vendor/purify.min.js?v=18"></script>
-  <script src="assets/config.js?v=18"></script>
-  <script src="assets/storage.js?v=18"></script>
-  <script src="assets/api.js?v=18"></script>
-  <script src="assets/markdown.js?v=18"></script>
-  <script src="assets/runner.js?v=18"></script>
-  <script src="assets/review.js?v=18"></script>
-  <script src="assets/templates-data.js?v=18"></script>
-  <script src="assets/letter-templates-data.js?v=18"></script>
-  <script src="assets/ai-templates-data.js?v=18"></script>
-  <script src="assets/fill.js?v=18"></script>
-  <script src="assets/combo.js?v=18"></script>
-  <script src="assets/recite.js?v=18"></script>
-  <script src="assets/tpl.js?v=18"></script>
-  <script src="assets/ui.js?v=18"></script>
+  <script src="assets/vendor/marked.min.js?v=19"></script>
+  <script src="assets/vendor/purify.min.js?v=19"></script>
+  <script src="assets/config.js?v=19"></script>
+  <script src="assets/storage.js?v=19"></script>
+  <script src="assets/api.js?v=19"></script>
+  <script src="assets/markdown.js?v=19"></script>
+  <script src="assets/runner.js?v=19"></script>
+  <script src="assets/review.js?v=19"></script>
+  <script src="assets/templates-data.js?v=19"></script>
+  <script src="assets/letter-templates-data.js?v=19"></script>
+  <script src="assets/ai-templates-data.js?v=19"></script>
+  <script src="assets/fill.js?v=19"></script>
+  <script src="assets/combo.js?v=19"></script>
+  <script src="assets/recite.js?v=19"></script>
+  <script src="assets/tpl.js?v=19"></script>
+  <script src="assets/ui.js?v=19"></script>
 </body>
 </html>

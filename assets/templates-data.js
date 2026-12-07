@@ -19,8 +19,8 @@ window.App = window.App || {};
     "use": "看到有年份的折线或柱状变化，先用这一篇。趋势向下时，同步替换 upward → downward、rose → declined。",
     "paragraphs": [
       "The line chart above traces the evolution of ① between ② and ③, a period that witnessed a steady upward trajectory. To be specific, the figure rose gradually from ④ to ⑤ before climbing markedly to ⑥. These statistics point to a broader social reality: ⑦ has been gaining momentum at a remarkable pace in recent years.",
-      "Several factors, in my view, converge to account for this encouraging trend. First and foremost, ⑧, which has made ⑨ far more accessible to ordinary people. Furthermore, a growing number of ⑩ now regard ⑪ as integral to ⑫. Most importantly, were we to underestimate the value of ①, we would deprive ourselves of ⑬.",
-      "It is not difficult to conclude that due attention must continue to be paid to ①. For one thing, it is imperative that the authorities ⑭. For another, ⑮ ought to throw their weight behind ⑯. Only by pooling the efforts of all sectors of society can we ⑰."
+      "Several factors converge to account for this encouraging trend. First and foremost, ⑧, which has made ⑨ far more accessible to ordinary people. Furthermore, a growing number of ⑩ now regard ⑪ as integral to ⑫. Most importantly, were we to underestimate the value of ①, we would deprive ourselves of ⑬.",
+      "All in all, we should bear in mind that ① is not a mere option but a necessity. For one thing, it is imperative that the authorities ⑭. For another, ⑮ ought to throw their weight behind ⑯. Only through their joint efforts can we ⑰."
     ],
     "blanks": [
       {
@@ -138,8 +138,8 @@ window.App = window.App || {};
     "use": "看到饼图、一年之内的柱状对比，用这一篇。全篇不出现 from...to...，只写占比与排序。",
     "paragraphs": [
       "The bar chart above delineates the distribution of ① in ②, with ③ occupying the largest share. To be specific, the proportions of ③, ④, ⑤ and ⑥ stand at ⑦, ⑧, ⑨ and ⑩ respectively. This pattern reflects a broader social reality: ⑪.",
-      "A combination of factors has given rise to this trend. To begin with, ⑫, which opens up a broader platform for ⑬ to ⑭. What is more, ⑮ increasingly attach importance to ⑯. Most importantly, were we to underestimate the value of ①, we would lose sight of ⑰.",
-      "In summary, it is not difficult to conclude that due attention must be paid to ①. For one thing, it is imperative that the authorities ⑱. For another, ⑲ ought to throw their weight behind this cause. Only by doing so can we ⑳."
+      "Several factors converge to account for this trend. First and foremost, ⑫, which opens up a broader platform for ⑬ to ⑭. Furthermore, ⑮ increasingly attach importance to ⑯. Most importantly, were we to underestimate the value of ①, we would lose sight of ⑰.",
+      "All in all, we should bear in mind that ① is not a mere option but a necessity. For one thing, it is imperative that the authorities ⑱. For another, ⑲ ought to throw their weight behind this cause. Only through their joint efforts can we ⑳."
     ],
     "blanks": [
       {
@@ -531,8 +531,8 @@ window.App = window.App || {};
     "use": "画面里有两个或多个人物在说话，用这一篇；不要直引原话，一律转述成 that 从句。",
     "paragraphs": [
       "As is symbolically depicted in the cartoon above, ① ② ③, ④. One remarks that ⑤; the other, however, contends that ⑥. Simple as the drawing is, it conveys a truth that cannot be overstated: ⑦ is of vital importance to ⑧.",
-      "Several factors, in my view, converge to explain this divergence of opinion. To begin with, ⑨, which explains why ⑩. What is more, ⑪ tend to ⑫ when ⑬. Most importantly, were we to ⑭, we would ⑮.",
-      "In summary, due attention must be paid to ⑦ by both individuals and society. For one thing, it is imperative that the authorities ⑯. For another, ⑰ ought to ⑱. Only by doing so can we embrace a more open-minded and inclusive world."
+      "Several factors, in my view, converge to explain why ⑦ matters. To begin with, ⑨, which explains why ⑩. What is more, ⑪ tend to ⑫ when ⑬. Most importantly, were we to ⑭, we would ⑮.",
+      "In summary, due attention must be paid to ⑦ by both individuals and society. For one thing, it is imperative that the authorities ⑯. For another, ⑰ ought to ⑱. Only by pooling the efforts of all sectors of society can we embrace a more open-minded and inclusive world."
     ],
     "blanks": [
       {
@@ -657,7 +657,7 @@ window.App = window.App || {};
     "paragraphs": [
       "The two cartoons, when placed side by side, present a thought-provoking contrast: ①, whereas ②. Simple as the drawings are, they convey a truth that cannot be overstated: ③.",
       "Several factors, in my view, converge to explain why ③ matters. To begin with, ④, which ⑤. What is more, ⑥ not only ⑦ but also ⑧. Most importantly, were we to ⑨, we would ⑩.",
-      "In summary, due attention must be paid to ③ by both individuals and society. For one thing, it is imperative that ⑪. For another, ⑫ ought to ⑬. Only in this way can we ⑭."
+      "In summary, due attention must be paid to ③ by both individuals and society. For one thing, it is imperative that ⑪. For another, ⑫ ought to ⑬. Only by pooling the efforts of all sectors of society can we ⑭."
     ],
     "blanks": [
       {
@@ -766,7 +766,7 @@ window.App = window.App || {};
     "paragraphs": [
       "Nowadays, ① has become a subject of widespread concern. The author maintains that ②. ③",
       "Several factors converge to account for the value of ④. First and foremost, ⑤, for it ⑥. Furthermore, ⑦. Most importantly, were we to ⑧, we would eventually ⑨.",
-      "In summary, we should bear in mind that ④ matters more than ⑩. For one thing, it is imperative that ⑪. For another, ⑫ ought to ⑬. Only in this way can we ⑭."
+      "All in all, we should bear in mind that ④ matters more than ⑩. For one thing, it is imperative that ⑪. For another, ⑫ ought to ⑬. Only through their joint efforts can we ⑭."
     ],
     "blanks": [
       {
@@ -897,16 +897,16 @@ window.App = window.App || {};
         '这些数据揭示了一个更广泛的社会现实：近年来⑦正以惊人的速度发展壮大。'
       ],
       [
-        '在我看来，多种因素共同促成了这一令人鼓舞的趋势。',
+        '多种因素共同促成了这一令人鼓舞的趋势。',
         '首先，⑧，这使得⑨对普通人来说变得容易获得得多。',
         '此外，越来越多⑩如今把⑪视为⑫不可或缺的一部分。',
         '最重要的是，如果我们低估①的价值，就会让自己失去⑬。'
       ],
       [
-        '不难得出结论：必须继续对①给予应有的重视。',
+        '总而言之，我们应牢记：①不是可有可无的选项，而是必需品。',
         '一方面，当务之急是有关部门⑭。',
         '另一方面，⑮应当大力支持⑯。',
-        '只有汇聚社会各界的努力，我们才能⑰。'
+        '只有通过各方的共同努力，我们才能⑰。'
       ]
     ],
     'tpl-02': [
@@ -916,16 +916,16 @@ window.App = window.App || {};
         '这一格局反映了更广泛的社会现实：⑪。'
       ],
       [
-        '多种因素共同造成了这一趋势。',
+        '多种因素共同促成了这一趋势。',
         '首先，⑫，这为⑬⑭开辟了更广阔的平台。',
         '此外，⑮越来越重视⑯。',
         '最重要的是，如果我们低估①的价值，就会忽视⑰。'
       ],
       [
-        '总之，不难得出结论：必须对①给予应有的重视。',
+        '总而言之，我们应牢记：①不是可有可无的选项，而是必需品。',
         '一方面，当务之急是有关部门⑱。',
         '另一方面，⑲应当大力支持这一事业。',
-        '只有这样，我们才能⑳。'
+        '只有通过各方的共同努力，我们才能⑳。'
       ]
     ],
     'tpl-03': [
@@ -973,7 +973,7 @@ window.App = window.App || {};
         '尽管画面简单，它传达的道理却怎么强调都不为过：⑦对⑧至关重要。'
       ],
       [
-        '在我看来，多种因素共同解释了这种意见分歧。',
+        '在我看来，多种因素共同解释了⑦为何重要。',
         '首先，⑨，这解释了为什么⑩。',
         '此外，当⑬时，⑪往往⑫。',
         '最重要的是，如果我们⑭，就会⑮。'
@@ -982,7 +982,7 @@ window.App = window.App || {};
         '总之，个人和社会都必须对⑦给予应有的重视。',
         '一方面，当务之急是有关部门⑯。',
         '另一方面，⑰应当⑱。',
-        '只有这样，我们才能拥抱一个更开放、更包容的世界。'
+        '只有汇聚社会各界的努力，我们才能拥抱一个更开放、更包容的世界。'
       ]
     ],
     'tpl-06': [
@@ -1000,7 +1000,7 @@ window.App = window.App || {};
         '总之，个人和社会都必须对③给予应有的重视。',
         '一方面，当务之急是⑪。',
         '另一方面，⑫应当⑬。',
-        '只有这样，我们才能⑭。'
+        '只有汇聚社会各界的努力，我们才能⑭。'
       ]
     ],
     'tpl-07': [
@@ -1015,10 +1015,10 @@ window.App = window.App || {};
         '最重要的是，如果我们⑧，最终就会⑨。'
       ],
       [
-        '总之，我们应牢记：④比⑩更重要。',
+        '总而言之，我们应牢记：④比⑩更重要。',
         '一方面，当务之急是⑪。',
         '另一方面，⑫应当⑬。',
-        '只有这样，我们才能⑭。'
+        '只有通过各方的共同努力，我们才能⑭。'
       ]
     ]
   };

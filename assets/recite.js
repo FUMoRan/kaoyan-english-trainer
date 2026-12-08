@@ -37,7 +37,11 @@ window.App = window.App || {};
     hint: false,
     aiBusy: false,
     done: false,
-    previewId: ''
+    previewId: '',
+    previewMode: 'blank',
+    fullMode: 'full',
+    fullTplId: '',
+    fullHighlight: false
   };
 
   let bound = false;
@@ -663,16 +667,20 @@ window.App = window.App || {};
     });
   }
 
-  function previewHtml(t) {
+  function previewHtml(t, mode) {
     const circles = App.templates.circles || '';
     const re = new RegExp('[' + circles + ']', 'g');
     const total = (t.paragraphs.join('').match(re) || []).length;
     const zhAll = zhOf(t);
+    const filled = mode === 'full';
     return '<div class="recite-head recite-preview-head">' +
         '<button type="button" class="recite-back" data-recite-home>返回</button>' +
-        '<button type="button" class="btn ghost small" data-recite-full="' + esc(t.id) + '">看全文</button>' +
         '<div class="recite-head-main"><h2>' + esc(t.no + ' · ' + t.title) + '</h2>' +
           '<p>' + esc(t.kind) + ' · 共 ' + total + ' 个空位</p></div>' +
+      '</div>' +
+      '<div class="text-switch" role="tablist" aria-label="显示方式">' +
+        '<button type="button" data-preview-mode="blank" class="' + (filled ? '' : 'is-active') + '">带空</button>' +
+        '<button type="button" data-preview-mode="full" class="' + (filled ? 'is-active' : '') + '">完整文章</button>' +
       '</div>' +
       (t.use ? '<p class="recite-preview-use">' + esc(t.use) + '</p>' : '') +
       (t.alt
@@ -688,13 +696,17 @@ window.App = window.App || {};
           return '<section class="preview-para"><h3>第 ' + (i + 1) + ' 段</h3>' +
             splitSentences(para).map(function (sentence, k) {
               return '<div class="preview-sentence">' +
-                '<p class="preview-text">' + previewParaHtml(sentence, circles) + '</p>' +
+                '<p class="preview-text">' +
+                  (filled ? esc(sampleFilled(t, sentence)) : previewParaHtml(sentence, circles)) +
+                '</p>' +
                 (zhList[k] ? '<p class="preview-zh">' + esc(zhList[k]) + '</p>' : '') +
                 '</div>';
             }).join('') + '</section>';
         }).join('') +
       '</div>' +
-      '<p class="hint">点任意横线空位，查看填法、示例和它在全文中的上下文。</p>';
+      (filled
+        ? '<p class="hint">已用示例词填满，方便通读全文；切回「带空」可看空位指导。</p>'
+        : '<p class="hint">点任意横线空位，查看填法、示例和它在全文中的上下文。</p>');
   }
 
   function renderPreview(col) {
@@ -703,9 +715,10 @@ window.App = window.App || {};
     if (!t) return;
     state.view = 'preview';
     state.previewId = t.id;
+    state.collection = col;
     $('#recite-home').hidden = false;
     $('#recite-session').hidden = true;
-    $('#recite-home').innerHTML = previewHtml(t);
+    $('#recite-home').innerHTML = previewHtml(t, state.previewMode);
     window.scrollTo(0, 0);
   }
 
@@ -723,7 +736,15 @@ window.App = window.App || {};
     });
   }
 
-  function fullBodyHtml(t, highlight) {
+  function inlineBlankHtml(text, circles) {
+    const re = new RegExp('[' + circles + ']', 'g');
+    return esc(text).replace(re, function (ch) {
+      return '<span class="full-blank">＿＿＿</span><sup class="full-blank-no">' + ch + '</sup>';
+    });
+  }
+
+  function fullBodyHtml(t, highlight, mode) {
+    const circles = App.templates.circles || '';
     const cur = highlight ? currentItem() : null;
     const curText = cur ? String(cur.fullText || '').replace(/\s+/g, '') : '';
     return (t.paragraphs || []).map(function (para, pi) {
@@ -731,21 +752,38 @@ window.App = window.App || {};
         splitSentences(para).map(function (sentence) {
           const filled = sampleFilled(t, sentence);
           const same = curText && String(filled).replace(/\s+/g, '') === curText;
-          return '<p class="full-sent' + (same ? ' is-current' : '') + '">' + esc(filled) + '</p>';
+          const body = mode === 'blank' ? inlineBlankHtml(sentence, circles) : esc(filled);
+          return '<p class="full-sent' + (same ? ' is-current' : '') + '">' + body + '</p>';
         }).join('') + '</section>';
     }).join('') +
-      '<p class="hint">示例内容已填满，方便通读全文；背诵时仍以空位句为准。</p>';
+      '<p class="hint">' + (mode === 'blank'
+        ? '这是带空的版本，可直接用来背结构；切到「完整文章」看示例填满的全文。'
+        : '示例内容已填满，方便通读全文；切到「带空」看模板骨架。') + '</p>';
+  }
+
+  function paintFull() {
+    const t = findTemplate(state.fullTplId);
+    if (!t) return;
+    $('#full-title').textContent = t.no + ' · ' + t.title;
+    $('#full-body').innerHTML = fullBodyHtml(t, state.fullHighlight, state.fullMode);
+    const buttons = document.querySelectorAll('[data-full-mode]');
+    Array.prototype.forEach.call(buttons, function (btn) {
+      btn.classList.toggle('is-active', btn.dataset.fullMode === state.fullMode);
+    });
+    if (state.fullHighlight) {
+      const cur = $('#full-body .is-current');
+      if (cur) window.requestAnimationFrame(function () { cur.scrollIntoView({ block: 'center' }); });
+    }
   }
 
   function openFull(t, highlight) {
     if (!t) return;
     const modal = $('#full-modal');
     if (!modal) return;
-    $('#full-title').textContent = t.no + ' · ' + t.title;
-    $('#full-body').innerHTML = fullBodyHtml(t, highlight);
+    state.fullTplId = t.id;
+    state.fullHighlight = !!highlight;
+    paintFull();
     modal.hidden = false;
-    const cur = modal.querySelector('.full-sent.is-current');
-    if (cur) window.requestAnimationFrame(function () { cur.scrollIntoView({ block: 'center' }); });
   }
 
   function openPeek(no) {
@@ -1258,6 +1296,13 @@ window.App = window.App || {};
       return;
     }
 
+    const modeBtn = event.target.closest('[data-preview-mode]');
+    if (modeBtn) {
+      state.previewMode = modeBtn.dataset.previewMode;
+      renderPreview(state.collection);
+      return;
+    }
+
     const listBtn = event.target.closest('[data-recite-list]');
     if (listBtn) {
       renderList(findCollection(listBtn.dataset.reciteList));
@@ -1369,6 +1414,12 @@ window.App = window.App || {};
     const fullModal = $('#full-modal');
     if (fullModal) {
       fullModal.addEventListener('click', function (event) {
+        const modeBtn = event.target.closest('[data-full-mode]');
+        if (modeBtn) {
+          state.fullMode = modeBtn.dataset.fullMode;
+          paintFull();
+          return;
+        }
         if (event.target === fullModal || event.target.closest('[data-full-close]')) fullModal.hidden = true;
       });
       fullModal.addEventListener('keydown', function (event) {

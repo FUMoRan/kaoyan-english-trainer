@@ -14,7 +14,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <link rel="icon" type="image/png" href="assets/icons/icon-192.png">
   <link rel="apple-touch-icon" href="assets/icons/icon-192.png">
-  <link rel="stylesheet" href="assets/styles.css?v=19">
+  <link rel="stylesheet" href="assets/styles.css?v=20">
 </head>
 <body>
   <header class="topbar">
@@ -217,6 +217,10 @@
         <h2 id="full-title">全文</h2>
         <button type="button" class="btn ghost small" data-full-close="1">关闭</button>
       </div>
+      <div class="text-switch full-switch" role="tablist" aria-label="全文显示方式">
+        <button type="button" data-full-mode="full">完整文章</button>
+        <button type="button" data-full-mode="blank">带空</button>
+      </div>
       <div id="full-body" class="full-body"></div>
     </div>
   </div>
@@ -229,21 +233,21 @@
   </div>
 
   <!-- 每次改动静态资源后，把下面的 ?v= 数字加一，避免手机缓存到旧 JS 与新的 HTML 混用 -->
-  <script src="assets/vendor/marked.min.js?v=19"></script>
-  <script src="assets/vendor/purify.min.js?v=19"></script>
-  <script src="assets/config.js?v=19"></script>
-  <script src="assets/storage.js?v=19"></script>
-  <script src="assets/api.js?v=19"></script>
-  <script src="assets/markdown.js?v=19"></script>
-  <script src="assets/runner.js?v=19"></script>
-  <script src="assets/review.js?v=19"></script>
-  <script src="assets/templates-data.js?v=19"></script>
-  <script src="assets/letter-templates-data.js?v=19"></script>
-  <script src="assets/ai-templates-data.js?v=19"></script>
-  <script src="assets/fill.js?v=19"></script>
-  <script src="assets/combo.js?v=19"></script>
-  <script src="assets/recite.js?v=19"></script>
-  <script src="assets/tpl.js?v=19"></script>
-  <script src="assets/ui.js?v=19"></script>
+  <script src="assets/vendor/marked.min.js?v=20"></script>
+  <script src="assets/vendor/purify.min.js?v=20"></script>
+  <script src="assets/config.js?v=20"></script>
+  <script src="assets/storage.js?v=20"></script>
+  <script src="assets/api.js?v=20"></script>
+  <script src="assets/markdown.js?v=20"></script>
+  <script src="assets/runner.js?v=20"></script>
+  <script src="assets/review.js?v=20"></script>
+  <script src="assets/templates-data.js?v=20"></script>
+  <script src="assets/letter-templates-data.js?v=20"></script>
+  <script src="assets/ai-templates-data.js?v=20"></script>
+  <script src="assets/fill.js?v=20"></script>
+  <script src="assets/combo.js?v=20"></script>
+  <script src="assets/recite.js?v=20"></script>
+  <script src="assets/tpl.js?v=20"></script>
+  <script src="assets/ui.js?v=20"></script>
 </body>
 </html>

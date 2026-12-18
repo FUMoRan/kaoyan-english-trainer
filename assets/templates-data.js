@@ -18,7 +18,7 @@ window.App = window.App || {};
     "example": "居民健康素养、快递业务量",
     "use": "看到有年份的折线或柱状变化，先用这一篇。趋势向下时，同步替换 upward → downward、rose → declined。",
     "paragraphs": [
-      "The line chart above traces the evolution of ① between ② and ③, a period that witnessed a steady upward trajectory. To be specific, the figure rose gradually from ④ to ⑤ before climbing markedly to ⑥. These statistics point to a broader social reality: ⑦ has been gaining momentum at a remarkable pace in recent years.",
+      "The line chart above traces the evolution of ① between ② and ③, a period that witnessed a steady upward trajectory. To be specific, the figure rose gradually from ④ to ⑤ before climbing markedly to ⑥. It is apparent from the statistics that growing attention has been paid to ①, which reflects ⑦.",
       "Several factors, in my view, converge to explain why this trend matters. To begin with, the majority of ⑧ believe that this trend will provide them with a broader platform to ⑨, which may put them in a beneficial position in the future. For instance, ⑩, ⑪, ⑫, which ⑬. Consequently, not only does this trend improve ⑭, but it also enables ⑧ to ⑮. Most importantly, were we to ignore ①, we would deprive future generations of ⑯.",
       "All in all, we should bear in mind that this trend is of great importance to ⑰. For one thing, it is imperative for the authorities to ⑱. For another, ⑲ ought to ⑳. Only through the joint efforts of all people can we ㉑."
     ],
@@ -26,7 +26,7 @@ window.App = window.App || {};
       {
         "no": 1,
         "label": "①",
-        "hint": "图表的核心对象：抽象指标写“水平 / 比率 / 数量”，实体写名词短语。全文出现三次，必须始终用同一个词。",
+        "hint": "图表的核心对象：抽象指标写“水平 / 比率 / 数量”，实体写名词短语。第一段出现两次，必须始终用同一个词。",
         "sample": "residents' health literacy level"
       },
       {
@@ -62,8 +62,8 @@ window.App = window.App || {};
       {
         "no": 7,
         "label": "⑦",
-        "hint": "社会现象概括，名词短语，作 has been gaining momentum 的主语。",
-        "sample": "public health awareness"
+        "hint": "关注度上升所反映的社会现实，写成名词短语，作 reflects 的宾语。",
+        "sample": "a widespread concern about health"
       },
       {
         "no": 8,
@@ -161,7 +161,7 @@ window.App = window.App || {};
     "example": "儿童户外活动、劳动课收获",
     "use": "看到饼图、一年之内的柱状对比，用这一篇。全篇不出现 from...to...，只写占比与排序。",
     "paragraphs": [
-      "The bar chart above delineates the distribution of ① in ②, with ③ occupying the largest share. To be specific, the proportions of ③, ④, ⑤ and ⑥ stand at ⑦, ⑧, ⑨ and ⑩ respectively. This pattern reflects a broader social reality: ⑪.",
+      "The bar chart above delineates the distribution of ① in ②, with ③ occupying the largest share. To be specific, the proportions of ③, ④, ⑤ and ⑥ stand at ⑦, ⑧, ⑨ and ⑩ respectively. It is apparent from the statistics that growing attention has been paid to ①, which reflects ⑪.",
       "Several factors, in my view, converge to explain why this trend matters. To begin with, the majority of ⑫ believe that this trend will provide them with a broader platform to ⑬, which may put them in a beneficial position in the future. For instance, ⑭, ⑮, ⑯, which ⑰. Consequently, not only does this trend improve ⑱, but it also enables ⑫ to ⑲. Most importantly, were we to ignore ①, we would deprive future generations of ⑳.",
       "All in all, we should bear in mind that this trend is of great importance to ㉑. For one thing, it is imperative for the authorities to ㉒. For another, ㉓ ought to ㉔. Only through the joint efforts of all people can we ㉕."
     ],
@@ -229,8 +229,8 @@ window.App = window.App || {};
       {
         "no": 11,
         "label": "⑪",
-        "hint": "社会现象句的落点，写成完整从句（谁重视什么）。",
-        "sample": "parents attach greater importance to children's all-round development"
+        "hint": "关注度上升所反映的社会现实，写成名词短语（谁的什么变化）。",
+        "sample": "parents' greater emphasis on children's all-round development"
       },
       {
         "no": 12,
@@ -328,7 +328,7 @@ window.App = window.App || {};
     "example": "养老机器人态度＋担忧",
     "use": "左右两幅图，无论静静、动静还是动动，都用这一篇；只换两幅图各自的主题词与数据。",
     "paragraphs": [
-      "The chart on the left portrays ①, while the chart on the right delineates ②. To be specific, the proportions of ③, ④ and ⑤ stand at ⑥, ⑦ and ⑧ respectively. Notably, ⑨ tops the list of concerns at ⑩. The two charts jointly reveal that ⑪.",
+      "The chart on the left portrays ①, while the chart on the right delineates ②. To be specific, the proportions of ③, ④ and ⑤ stand at ⑥, ⑦ and ⑧ respectively. Notably, ⑨ tops the list of concerns at ⑩. It is apparent from the charts that growing attention has been paid to ①, which reflects ⑪.",
       "Several factors, in my view, converge to explain why this trend matters. To begin with, the majority of ⑫ believe that this trend will provide them with a broader platform to ⑬, which may put them in a beneficial position in the future. For instance, ⑭, ⑮, ⑯, which ⑰. Consequently, not only does this trend improve ⑱, but it also enables ⑫ to ⑲. Most importantly, were we to ignore ①, we would deprive future generations of ⑳.",
       "All in all, we should bear in mind that this trend is of great importance to ㉑. For one thing, it is imperative for the authorities to ㉒. For another, ㉓ ought to ㉔. Only through the joint efforts of all people can we ㉕."
     ],
@@ -336,7 +336,7 @@ window.App = window.App || {};
       {
         "no": 1,
         "label": "①",
-        "hint": "左图主题，名词短语。第三段还会复用，全文保持一致。",
+        "hint": "左图主题，名词短语。第一段末句会再出现一次，必须同形。",
         "sample": "consumers' attitudes towards elderly-care robots"
       },
       {
@@ -396,8 +396,8 @@ window.App = window.App || {};
       {
         "no": 11,
         "label": "⑪",
-        "hint": "两图共同结论，一句话同时覆盖左右两图。",
-        "sample": "robots are widely welcomed, yet safety remains a pressing worry"
+        "hint": "两图共同反映的社会现实，写成名词短语，一句话覆盖左右两图。",
+        "sample": "the public's mixed feelings about such devices"
       },
       {
         "no": 12,
@@ -495,7 +495,7 @@ window.App = window.App || {};
     "example": "龙舟、公园锻炼",
     "use": "画面里没有对话，只有环境、人物、动作与表情时，用这一篇；对话型见下一篇。",
     "paragraphs": [
-      "As is symbolically depicted in the cartoon above, ① ② ③, ④, with ⑤. Simple as the drawing is, it conveys a truth that cannot be overstated: ⑥ is indispensable to ⑦.",
+      "As is symbolically depicted in the cartoon above, ① ② ③, ④, with ⑤. Simple as the drawing is, it conveys a truth that the utmost importance ought to be attached to ⑥ by ⑦.",
       "Several factors, in my view, converge to explain why ⑥ matters. To begin with, the majority of ⑧ believe that ⑥ will provide them with a broader platform to ⑨, which may put them in a beneficial position in the future. For instance, ⑩, ⑪, ⑫, which ⑬. Consequently, not only does ⑥ improve ⑭, but it also enables ⑧ to ⑮. Most importantly, were we to ignore ⑥, we would deprive future generations of ⑯.",
       "All in all, we should bear in mind that ⑥ is of great importance to ⑰. For one thing, it is imperative for the authorities to ⑱. For another, ⑲ ought to ⑳. Only through the joint efforts of all people can we ㉑."
     ],
@@ -539,8 +539,8 @@ window.App = window.App || {};
       {
         "no": 7,
         "label": "⑦",
-        "hint": "方面，与 indispensable to 搭配。",
-        "sample": "a nation's identity and vitality"
+        "hint": "应当重视⑥的主体，与 by 搭配；用群体名词，避免与二段的⑧重复。",
+        "sample": "the whole society"
       },
       {
         "no": 8,
@@ -638,7 +638,7 @@ window.App = window.App || {};
     "example": "校园讲座、读书",
     "use": "画面里有两个或多个人物在说话，用这一篇；不要直引原话，一律转述成 that 从句。",
     "paragraphs": [
-      "As is symbolically depicted in the cartoon above, ① ② ③, ④. One remarks that ⑤; the other, however, contends that ⑥. Simple as the drawing is, it conveys a truth that cannot be overstated: ⑦ is of vital importance to ⑧.",
+      "As is symbolically depicted in the cartoon above, ① ② ③, ④. One remarks that ⑤; the other, however, contends that ⑥. Simple as the drawing is, it conveys a truth that the utmost importance ought to be attached to ⑦ by ⑧.",
       "Several factors, in my view, converge to explain why ⑦ matters. To begin with, the majority of ⑨ believe that ⑦ will provide them with a broader platform to ⑩, which may put them in a beneficial position in the future. For instance, ⑪, ⑫, ⑬, which ⑭. Consequently, not only does ⑦ improve ⑮, but it also enables ⑨ to ⑯. Most importantly, were we to ignore ⑦, we would deprive future generations of ⑰.",
       "All in all, we should bear in mind that ⑦ is of great importance to ⑱. For one thing, it is imperative for the authorities to ⑲. For another, ⑳ ought to ㉑. Only through the joint efforts of all people can we ㉒."
     ],
@@ -688,8 +688,8 @@ window.App = window.App || {};
       {
         "no": 8,
         "label": "⑧",
-        "hint": "方面，与 of vital importance to 搭配。",
-        "sample": "personal growth"
+        "hint": "应当重视⑦的主体，与 by 搭配；用单数群体名词，避免与二段的⑨重复。",
+        "sample": "every student"
       },
       {
         "no": 9,
@@ -787,7 +787,7 @@ window.App = window.App || {};
     "example": "写作业 vs 躺沙发",
     "use": "左右两幅对比图用这一篇；若是一幅图画加一张图表，把首段换成下方的替换句即可，二、三段不动。",
     "paragraphs": [
-      "The two cartoons, when placed side by side, present a thought-provoking contrast: ①, whereas ②. Simple as the drawings are, they convey a truth that cannot be overstated: ③.",
+      "The two cartoons, when placed side by side, present a thought-provoking contrast: ①, whereas ②. Simple as the drawings are, they convey a truth that the utmost importance ought to be attached to ③.",
       "Several factors, in my view, converge to explain why ③ matters. To begin with, the majority of ④ believe that ③ will provide them with a broader platform to ⑤, which may put them in a beneficial position in the future. For instance, ⑥, ⑦, ⑧, which ⑨. Consequently, not only does ③ improve ⑩, but it also enables ④ to ⑪. Most importantly, were we to ignore ③, we would deprive future generations of ⑫.",
       "All in all, we should bear in mind that ③ is of great importance to ⑬. For one thing, it is imperative for the authorities to ⑭. For another, ⑮ ought to ⑯. Only through the joint efforts of all people can we ⑰."
     ],
@@ -807,7 +807,7 @@ window.App = window.App || {};
       {
         "no": 3,
         "label": "③",
-        "hint": "两图共同的寓意（一个名词短语，不要写成句子）。",
+        "hint": "两图共同的寓意，一个名词短语，作 attached to 的宾语。",
         "sample": "self-discipline"
       },
       {
@@ -1068,7 +1068,7 @@ window.App = window.App || {};
     [
       "上图折线图呈现了①在②到③期间的演变，这一时期呈现出稳步上升的态势。",
       "具体而言，该数值从④逐步升至⑤，随后又显著攀升至⑥。",
-      "这些数据揭示了一个更广泛的社会现实：近年来⑦正以惊人的速度发展壮大。"
+      "从统计数据可以明显看出，人们越来越关注①，这反映了⑦。"
     ],
     [
       "在我看来，多种因素共同解释了这一趋势为何重要。",
@@ -1088,7 +1088,7 @@ window.App = window.App || {};
     [
       "上图柱状图勾勒了②年①的分布，其中③占比最大。",
       "具体而言，③、④、⑤和⑥的比例分别为⑦、⑧、⑨和⑩。",
-      "这一格局反映了更广泛的社会现实：⑪。"
+      "从统计数据可以明显看出，人们越来越关注①，这反映了⑪。"
     ],
     [
       "在我看来，多种因素共同解释了这一趋势为何重要。",
@@ -1109,7 +1109,7 @@ window.App = window.App || {};
       "左图描绘了①，而右图勾勒了②。",
       "具体而言，③、④和⑤的比例分别为⑥、⑦和⑧。",
       "值得注意的是，⑨以⑩位居关注度榜首。",
-      "两幅图共同表明：⑪。"
+      "从图表可以明显看出，人们越来越关注①，这反映了⑪。"
     ],
     [
       "在我看来，多种因素共同解释了这一趋势为何重要。",
@@ -1128,7 +1128,7 @@ window.App = window.App || {};
   "tpl-04": [
     [
       "如上图漫画象征性描绘的那样，① ② ③，④，并伴有⑤。",
-      "尽管画面简单，它传达的道理却怎么强调都不为过：⑥对⑦不可或缺。"
+      "尽管画面简单，它传达了一个道理：⑥应当受到⑦的高度重视。"
     ],
     [
       "在我看来，多种因素共同解释了⑥为何重要。",
@@ -1148,7 +1148,7 @@ window.App = window.App || {};
     [
       "如上图漫画象征性描绘的那样，① ② ③，④。",
       "一个人说⑤；然而另一个人主张⑥。",
-      "尽管画面简单，它传达的道理却怎么强调都不为过：⑦对⑧至关重要。"
+      "尽管画面简单，它传达了一个道理：⑦应当受到⑧的高度重视。"
     ],
     [
       "在我看来，多种因素共同解释了⑦为何重要。",
@@ -1167,7 +1167,7 @@ window.App = window.App || {};
   "tpl-06": [
     [
       "两幅漫画并置时呈现出引人深思的对比：①，而②。",
-      "尽管画面简单，它们传达的道理却怎么强调都不为过：③。"
+      "尽管画面简单，它们传达了一个道理：③应当受到高度重视。"
     ],
     [
       "在我看来，多种因素共同解释了③为何重要。",

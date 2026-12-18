@@ -19,8 +19,8 @@ window.App = window.App || {};
     "use": "看到有年份的折线或柱状变化，先用这一篇。趋势向下时，同步替换 upward → downward、rose → declined。",
     "paragraphs": [
       "The line chart above traces the evolution of ① between ② and ③, a period that witnessed a steady upward trajectory. To be specific, the figure rose gradually from ④ to ⑤ before climbing markedly to ⑥. These statistics point to a broader social reality: ⑦ has been gaining momentum at a remarkable pace in recent years.",
-      "Several factors, in my view, converge to explain why ① matters. To begin with, the majority of ⑧ believe that ① will provide them with a broader platform to ⑨, which may put them in a beneficial position in the future. For instance, ⑩, ⑪, ⑫, which ⑬. Consequently, not only does ① improve ⑭, but it also enables ⑧ to ⑮. Most importantly, were we to ignore ①, we would deprive future generations of ⑯.",
-      "All in all, we should bear in mind that ① is of great importance to ⑰. For one thing, it is imperative for the authorities to ⑱. For another, ⑲ ought to ⑳. Only through the joint efforts of all people can we ㉑."
+      "Several factors, in my view, converge to explain why this trend matters. To begin with, the majority of ⑧ believe that this trend will provide them with a broader platform to ⑨, which may put them in a beneficial position in the future. For instance, ⑩, ⑪, ⑫, which ⑬. Consequently, not only does this trend improve ⑭, but it also enables ⑧ to ⑮. Most importantly, were we to ignore ①, we would deprive future generations of ⑯.",
+      "All in all, we should bear in mind that this trend is of great importance to ⑰. For one thing, it is imperative for the authorities to ⑱. For another, ⑲ ought to ⑳. Only through the joint efforts of all people can we ㉑."
     ],
     "blanks": [
       {
@@ -68,86 +68,86 @@ window.App = window.App || {};
       {
         "no": 8,
         "label": "⑧",
-        "hint": "大多数人句的主语人群，用复数。下一句 not only 会复用它，必须同一个词。",
-        "sample": "undergraduates"
+        "hint": "大多数人句的主语人群，用复数。第四句 not only 会复用它，必须同一个词。",
+        "sample": "residents"
       },
       {
         "no": 9,
         "label": "⑨",
         "hint": "provide sb. with a platform to 后面接动词短语。",
-        "sample": "broaden their horizons"
+        "sample": "lead a healthier life"
       },
       {
         "no": 10,
         "label": "⑩",
         "hint": "举例句的主体，人或者群体。",
-        "sample": "a close friend of mine"
+        "sample": "a neighbor of mine"
       },
       {
         "no": 11,
         "label": "⑪",
         "hint": "对主体的补充说明，名词短语或同位语。",
-        "sample": "an undergraduate majoring in engineering"
+        "sample": "a retired teacher in his sixties"
       },
       {
         "no": 12,
         "label": "⑫",
         "hint": "主体做的事：谓语＋宾语，与 C 单复数一致。",
-        "sample": "spends an hour reading every day"
+        "sample": "checks his blood pressure every week"
       },
       {
         "no": 13,
         "label": "⑬",
         "hint": "which 从句的谓语部分，说明行为带来的好处，时态与 E 一致。",
-        "sample": "has noticeably improved his efficiency"
+        "sample": "has helped him keep his condition under control"
       },
       {
         "no": 14,
         "label": "⑭",
-        "hint": "not only does 主题词 improve 后面的对象，名词短语。主题词是复数时，does 改 do。",
-        "sample": "academic performance"
+        "hint": "not only does 后面 improve 的对象，名词短语。图表篇的主语是 this trend，图画篇是主题词。",
+        "sample": "their overall health"
       },
       {
         "no": 15,
         "label": "⑮",
         "hint": "but it also enables 人群 to 后面的动词短语。主题词是复数时，it also enables 改 they also enable。",
-        "sample": "step out of their comfort zone"
+        "sample": "make informed choices about diet and exercise"
       },
       {
         "no": 16,
         "label": "⑯",
         "hint": "忽视主题词会失去的东西，名词短语，与 deprive ... of 搭配。",
-        "sample": "the very identity that distinguishes us"
+        "sample": "a healthier and longer life"
       },
       {
         "no": 17,
         "label": "⑰",
         "hint": "is of great importance to 后面的对象，名词短语。",
-        "sample": "personal growth"
+        "sample": "people's quality of life"
       },
       {
         "no": 18,
         "label": "⑱",
         "hint": "it is imperative for the authorities to 后面接动词原形。",
-        "sample": "provide more accessible resources"
+        "sample": "invest more in community health education"
       },
       {
         "no": 19,
         "label": "⑲",
         "hint": "第二个措施主体，用复数。",
-        "sample": "schools and the media"
+        "sample": "medical institutions and the media"
       },
       {
         "no": 20,
         "label": "⑳",
         "hint": "ought to 后面接动词原形。",
-        "sample": "create a supportive atmosphere"
+        "sample": "spread reliable health knowledge"
       },
       {
         "no": 21,
         "label": "㉑",
         "hint": "Only through ... can we 后面接动词短语。",
-        "sample": "embrace a more promising future"
+        "sample": "build a healthier and more harmonious society"
       }
     ],
     "extra": ""
@@ -162,8 +162,8 @@ window.App = window.App || {};
     "use": "看到饼图、一年之内的柱状对比，用这一篇。全篇不出现 from...to...，只写占比与排序。",
     "paragraphs": [
       "The bar chart above delineates the distribution of ① in ②, with ③ occupying the largest share. To be specific, the proportions of ③, ④, ⑤ and ⑥ stand at ⑦, ⑧, ⑨ and ⑩ respectively. This pattern reflects a broader social reality: ⑪.",
-      "Several factors, in my view, converge to explain why ① matters. To begin with, the majority of ⑫ believe that ① will provide them with a broader platform to ⑬, which may put them in a beneficial position in the future. For instance, ⑭, ⑮, ⑯, which ⑰. Consequently, not only do ① improve ⑱, but they also enable ⑫ to ⑲. Most importantly, were we to ignore ①, we would deprive future generations of ⑳.",
-      "All in all, we should bear in mind that ① is of great importance to ㉑. For one thing, it is imperative for the authorities to ㉒. For another, ㉓ ought to ㉔. Only through the joint efforts of all people can we ㉕."
+      "Several factors, in my view, converge to explain why this trend matters. To begin with, the majority of ⑫ believe that this trend will provide them with a broader platform to ⑬, which may put them in a beneficial position in the future. For instance, ⑭, ⑮, ⑯, which ⑰. Consequently, not only does this trend improve ⑱, but it also enables ⑫ to ⑲. Most importantly, were we to ignore ①, we would deprive future generations of ⑳.",
+      "All in all, we should bear in mind that this trend is of great importance to ㉑. For one thing, it is imperative for the authorities to ㉒. For another, ㉓ ought to ㉔. Only through the joint efforts of all people can we ㉕."
     ],
     "blanks": [
       {
@@ -235,86 +235,86 @@ window.App = window.App || {};
       {
         "no": 12,
         "label": "⑫",
-        "hint": "大多数人句的主语人群，用复数。下一句 not only 会复用它，必须同一个词。",
-        "sample": "undergraduates"
+        "hint": "大多数人句的主语人群，用复数。第四句 not only 会复用它，必须同一个词。",
+        "sample": "parents"
       },
       {
         "no": 13,
         "label": "⑬",
         "hint": "provide sb. with a platform to 后面接动词短语。",
-        "sample": "broaden their horizons"
+        "sample": "give their children more outdoor time"
       },
       {
         "no": 14,
         "label": "⑭",
         "hint": "举例句的主体，人或者群体。",
-        "sample": "a close friend of mine"
+        "sample": "a mother in her thirties"
       },
       {
         "no": 15,
         "label": "⑮",
         "hint": "对主体的补充说明，名词短语或同位语。",
-        "sample": "an undergraduate majoring in engineering"
+        "sample": "a primary school teacher"
       },
       {
         "no": 16,
         "label": "⑯",
         "hint": "主体做的事：谓语＋宾语，与 C 单复数一致。",
-        "sample": "spends an hour reading every day"
+        "sample": "takes her son to the park every weekend"
       },
       {
         "no": 17,
         "label": "⑰",
         "hint": "which 从句的谓语部分，说明行为带来的好处，时态与 E 一致。",
-        "sample": "has noticeably improved his efficiency"
+        "sample": "has made him more outgoing and confident"
       },
       {
         "no": 18,
         "label": "⑱",
-        "hint": "not only does 主题词 improve 后面的对象，名词短语。主题词是复数时，does 改 do。",
-        "sample": "academic performance"
+        "hint": "not only does 后面 improve 的对象，名词短语。图表篇的主语是 this trend，图画篇是主题词。",
+        "sample": "children's physical fitness"
       },
       {
         "no": 19,
         "label": "⑲",
         "hint": "but it also enables 人群 to 后面的动词短语。主题词是复数时，it also enables 改 they also enable。",
-        "sample": "step out of their comfort zone"
+        "sample": "develop a lifelong habit of exercise"
       },
       {
         "no": 20,
         "label": "⑳",
         "hint": "忽视主题词会失去的东西，名词短语，与 deprive ... of 搭配。",
-        "sample": "the very identity that distinguishes us"
+        "sample": "the chance to grow up close to nature"
       },
       {
         "no": 21,
         "label": "㉑",
         "hint": "is of great importance to 后面的对象，名词短语。",
-        "sample": "personal growth"
+        "sample": "children's all-round development"
       },
       {
         "no": 22,
         "label": "㉒",
         "hint": "it is imperative for the authorities to 后面接动词原形。",
-        "sample": "provide more accessible resources"
+        "sample": "build more safe and accessible playgrounds"
       },
       {
         "no": 23,
         "label": "㉓",
         "hint": "第二个措施主体，用复数。",
-        "sample": "schools and the media"
+        "sample": "schools and communities"
       },
       {
         "no": 24,
         "label": "㉔",
         "hint": "ought to 后面接动词原形。",
-        "sample": "create a supportive atmosphere"
+        "sample": "organize more outdoor activities"
       },
       {
         "no": 25,
         "label": "㉕",
         "hint": "Only through ... can we 后面接动词短语。",
-        "sample": "embrace a more promising future"
+        "sample": "raise a healthier and happier generation"
       }
     ],
     "extra": ""
@@ -329,8 +329,8 @@ window.App = window.App || {};
     "use": "左右两幅图，无论静静、动静还是动动，都用这一篇；只换两幅图各自的主题词与数据。",
     "paragraphs": [
       "The chart on the left portrays ①, while the chart on the right delineates ②. To be specific, the proportions of ③, ④ and ⑤ stand at ⑥, ⑦ and ⑧ respectively. Notably, ⑨ tops the list of concerns at ⑩. The two charts jointly reveal that ⑪.",
-      "Several factors, in my view, converge to explain why ① matters. To begin with, the majority of ⑫ believe that ① will provide them with a broader platform to ⑬, which may put them in a beneficial position in the future. For instance, ⑭, ⑮, ⑯, which ⑰. Consequently, not only do ① improve ⑱, but they also enable ⑫ to ⑲. Most importantly, were we to ignore ①, we would deprive future generations of ⑳.",
-      "All in all, we should bear in mind that ① is of great importance to ㉑. For one thing, it is imperative for the authorities to ㉒. For another, ㉓ ought to ㉔. Only through the joint efforts of all people can we ㉕."
+      "Several factors, in my view, converge to explain why this trend matters. To begin with, the majority of ⑫ believe that this trend will provide them with a broader platform to ⑬, which may put them in a beneficial position in the future. For instance, ⑭, ⑮, ⑯, which ⑰. Consequently, not only does this trend improve ⑱, but it also enables ⑫ to ⑲. Most importantly, were we to ignore ①, we would deprive future generations of ⑳.",
+      "All in all, we should bear in mind that this trend is of great importance to ㉑. For one thing, it is imperative for the authorities to ㉒. For another, ㉓ ought to ㉔. Only through the joint efforts of all people can we ㉕."
     ],
     "blanks": [
       {
@@ -402,86 +402,86 @@ window.App = window.App || {};
       {
         "no": 12,
         "label": "⑫",
-        "hint": "大多数人句的主语人群，用复数。下一句 not only 会复用它，必须同一个词。",
-        "sample": "undergraduates"
+        "hint": "大多数人句的主语人群，用复数。第四句 not only 会复用它，必须同一个词。",
+        "sample": "young people"
       },
       {
         "no": 13,
         "label": "⑬",
         "hint": "provide sb. with a platform to 后面接动词短语。",
-        "sample": "broaden their horizons"
+        "sample": "care for their elderly parents"
       },
       {
         "no": 14,
         "label": "⑭",
         "hint": "举例句的主体，人或者群体。",
-        "sample": "a close friend of mine"
+        "sample": "a colleague of mine"
       },
       {
         "no": 15,
         "label": "⑮",
         "hint": "对主体的补充说明，名词短语或同位语。",
-        "sample": "an undergraduate majoring in engineering"
+        "sample": "an engineer working in another city"
       },
       {
         "no": 16,
         "label": "⑯",
         "hint": "主体做的事：谓语＋宾语，与 C 单复数一致。",
-        "sample": "spends an hour reading every day"
+        "sample": "uses a monitoring device to watch over his mother"
       },
       {
         "no": 17,
         "label": "⑰",
         "hint": "which 从句的谓语部分，说明行为带来的好处，时态与 E 一致。",
-        "sample": "has noticeably improved his efficiency"
+        "sample": "has eased his constant worry"
       },
       {
         "no": 18,
         "label": "⑱",
-        "hint": "not only does 主题词 improve 后面的对象，名词短语。主题词是复数时，does 改 do。",
-        "sample": "academic performance"
+        "hint": "not only does 后面 improve 的对象，名词短语。图表篇的主语是 this trend，图画篇是主题词。",
+        "sample": "the efficiency of elderly care"
       },
       {
         "no": 19,
         "label": "⑲",
         "hint": "but it also enables 人群 to 后面的动词短语。主题词是复数时，it also enables 改 they also enable。",
-        "sample": "step out of their comfort zone"
+        "sample": "balance work and family responsibilities"
       },
       {
         "no": 20,
         "label": "⑳",
         "hint": "忽视主题词会失去的东西，名词短语，与 deprive ... of 搭配。",
-        "sample": "the very identity that distinguishes us"
+        "sample": "the warmth of face-to-face company"
       },
       {
         "no": 21,
         "label": "㉑",
         "hint": "is of great importance to 后面的对象，名词短语。",
-        "sample": "personal growth"
+        "sample": "the well-being of the elderly"
       },
       {
         "no": 22,
         "label": "㉒",
         "hint": "it is imperative for the authorities to 后面接动词原形。",
-        "sample": "provide more accessible resources"
+        "sample": "set clear safety standards for such devices"
       },
       {
         "no": 23,
         "label": "㉓",
         "hint": "第二个措施主体，用复数。",
-        "sample": "schools and the media"
+        "sample": "technology companies and communities"
       },
       {
         "no": 24,
         "label": "㉔",
         "hint": "ought to 后面接动词原形。",
-        "sample": "create a supportive atmosphere"
+        "sample": "combine smart devices with human care"
       },
       {
         "no": 25,
         "label": "㉕",
         "hint": "Only through ... can we 后面接动词短语。",
-        "sample": "embrace a more promising future"
+        "sample": "offer the elderly a safer and more dignified life"
       }
     ],
     "extra": ""
@@ -545,50 +545,50 @@ window.App = window.App || {};
       {
         "no": 8,
         "label": "⑧",
-        "hint": "大多数人句的主语人群，用复数。下一句 not only 会复用它，必须同一个词。",
-        "sample": "undergraduates"
+        "hint": "大多数人句的主语人群，用复数。第四句 not only 会复用它，必须同一个词。",
+        "sample": "young people"
       },
       {
         "no": 9,
         "label": "⑨",
         "hint": "provide sb. with a platform to 后面接动词短语。",
-        "sample": "broaden their horizons"
+        "sample": "learn about their cultural heritage"
       },
       {
         "no": 10,
         "label": "⑩",
         "hint": "举例句的主体，人或者群体。",
-        "sample": "a close friend of mine"
+        "sample": "a classmate of mine"
       },
       {
         "no": 11,
         "label": "⑪",
         "hint": "对主体的补充说明，名词短语或同位语。",
-        "sample": "an undergraduate majoring in engineering"
+        "sample": "a sophomore majoring in history"
       },
       {
         "no": 12,
         "label": "⑫",
         "hint": "主体做的事：谓语＋宾语，与 C 单复数一致。",
-        "sample": "spends an hour reading every day"
+        "sample": "visits museums every month"
       },
       {
         "no": 13,
         "label": "⑬",
         "hint": "which 从句的谓语部分，说明行为带来的好处，时态与 E 一致。",
-        "sample": "has noticeably improved his efficiency"
+        "sample": "has deepened her understanding of tradition"
       },
       {
         "no": 14,
         "label": "⑭",
-        "hint": "not only does 主题词 improve 后面的对象，名词短语。主题词是复数时，does 改 do。",
-        "sample": "academic performance"
+        "hint": "not only does 后面 improve 的对象，名词短语。图表篇的主语是 this trend，图画篇是主题词。",
+        "sample": "our sense of belonging"
       },
       {
         "no": 15,
         "label": "⑮",
         "hint": "but it also enables 人群 to 后面的动词短语。主题词是复数时，it also enables 改 they also enable。",
-        "sample": "step out of their comfort zone"
+        "sample": "connect with their cultural roots"
       },
       {
         "no": 16,
@@ -600,13 +600,13 @@ window.App = window.App || {};
         "no": 17,
         "label": "⑰",
         "hint": "is of great importance to 后面的对象，名词短语。",
-        "sample": "personal growth"
+        "sample": "a nation's cultural confidence"
       },
       {
         "no": 18,
         "label": "⑱",
         "hint": "it is imperative for the authorities to 后面接动词原形。",
-        "sample": "provide more accessible resources"
+        "sample": "allocate more resources to protecting intangible heritage"
       },
       {
         "no": 19,
@@ -618,13 +618,13 @@ window.App = window.App || {};
         "no": 20,
         "label": "⑳",
         "hint": "ought to 后面接动词原形。",
-        "sample": "create a supportive atmosphere"
+        "sample": "encourage the young to experience traditional customs firsthand"
       },
       {
         "no": 21,
         "label": "㉑",
         "hint": "Only through ... can we 后面接动词短语。",
-        "sample": "embrace a more promising future"
+        "sample": "keep our cultural heritage alive"
       }
     ],
     "extra": ""
@@ -694,14 +694,14 @@ window.App = window.App || {};
       {
         "no": 9,
         "label": "⑨",
-        "hint": "大多数人句的主语人群，用复数。下一句 not only 会复用它，必须同一个词。",
+        "hint": "大多数人句的主语人群，用复数。第四句 not only 会复用它，必须同一个词。",
         "sample": "undergraduates"
       },
       {
         "no": 10,
         "label": "⑩",
         "hint": "provide sb. with a platform to 后面接动词短语。",
-        "sample": "broaden their horizons"
+        "sample": "embrace views different from their own"
       },
       {
         "no": 11,
@@ -719,43 +719,43 @@ window.App = window.App || {};
         "no": 13,
         "label": "⑬",
         "hint": "主体做的事：谓语＋宾语，与 C 单复数一致。",
-        "sample": "spends an hour reading every day"
+        "sample": "attends lectures outside his major every week"
       },
       {
         "no": 14,
         "label": "⑭",
         "hint": "which 从句的谓语部分，说明行为带来的好处，时态与 E 一致。",
-        "sample": "has noticeably improved his efficiency"
+        "sample": "has broadened his horizons considerably"
       },
       {
         "no": 15,
         "label": "⑮",
-        "hint": "not only does 主题词 improve 后面的对象，名词短语。主题词是复数时，does 改 do。",
-        "sample": "academic performance"
+        "hint": "not only does 后面 improve 的对象，名词短语。图表篇的主语是 this trend，图画篇是主题词。",
+        "sample": "our ability to think critically"
       },
       {
         "no": 16,
         "label": "⑯",
         "hint": "but it also enables 人群 to 后面的动词短语。主题词是复数时，it also enables 改 they also enable。",
-        "sample": "step out of their comfort zone"
+        "sample": "learn from people with different backgrounds"
       },
       {
         "no": 17,
         "label": "⑰",
         "hint": "忽视主题词会失去的东西，名词短语，与 deprive ... of 搭配。",
-        "sample": "the very identity that distinguishes us"
+        "sample": "the chance to grow into tolerant and open-minded adults"
       },
       {
         "no": 18,
         "label": "⑱",
         "hint": "is of great importance to 后面的对象，名词短语。",
-        "sample": "personal growth"
+        "sample": "a well-rounded life"
       },
       {
         "no": 19,
         "label": "⑲",
         "hint": "it is imperative for the authorities to 后面接动词原形。",
-        "sample": "provide more accessible resources"
+        "sample": "provide more accessible public lectures"
       },
       {
         "no": 20,
@@ -767,13 +767,13 @@ window.App = window.App || {};
         "no": 21,
         "label": "㉑",
         "hint": "ought to 后面接动词原形。",
-        "sample": "create a supportive atmosphere"
+        "sample": "create a supportive atmosphere for free discussion"
       },
       {
         "no": 22,
         "label": "㉒",
         "hint": "Only through ... can we 后面接动词短语。",
-        "sample": "embrace a more promising future"
+        "sample": "build a more open and inclusive world"
       }
     ],
     "extra": ""
@@ -813,56 +813,56 @@ window.App = window.App || {};
       {
         "no": 4,
         "label": "④",
-        "hint": "大多数人句的主语人群，用复数。下一句 not only 会复用它，必须同一个词。",
+        "hint": "大多数人句的主语人群，用复数。第四句 not only 会复用它，必须同一个词。",
         "sample": "undergraduates"
       },
       {
         "no": 5,
         "label": "⑤",
         "hint": "provide sb. with a platform to 后面接动词短语。",
-        "sample": "broaden their horizons"
+        "sample": "manage their time wisely"
       },
       {
         "no": 6,
         "label": "⑥",
         "hint": "举例句的主体，人或者群体。",
-        "sample": "a close friend of mine"
+        "sample": "a roommate of mine"
       },
       {
         "no": 7,
         "label": "⑦",
         "hint": "对主体的补充说明，名词短语或同位语。",
-        "sample": "an undergraduate majoring in engineering"
+        "sample": "a junior majoring in computer science"
       },
       {
         "no": 8,
         "label": "⑧",
         "hint": "主体做的事：谓语＋宾语，与 C 单复数一致。",
-        "sample": "spends an hour reading every day"
+        "sample": "finishes his assignments before dinner"
       },
       {
         "no": 9,
         "label": "⑨",
         "hint": "which 从句的谓语部分，说明行为带来的好处，时态与 E 一致。",
-        "sample": "has noticeably improved his efficiency"
+        "sample": "has freed up his evenings for reading"
       },
       {
         "no": 10,
         "label": "⑩",
-        "hint": "not only does 主题词 improve 后面的对象，名词短语。主题词是复数时，does 改 do。",
+        "hint": "not only does 后面 improve 的对象，名词短语。图表篇的主语是 this trend，图画篇是主题词。",
         "sample": "academic performance"
       },
       {
         "no": 11,
         "label": "⑪",
         "hint": "but it also enables 人群 to 后面的动词短语。主题词是复数时，it also enables 改 they also enable。",
-        "sample": "step out of their comfort zone"
+        "sample": "resist the temptation of short videos"
       },
       {
         "no": 12,
         "label": "⑫",
         "hint": "忽视主题词会失去的东西，名词短语，与 deprive ... of 搭配。",
-        "sample": "the very identity that distinguishes us"
+        "sample": "the ability to pursue long-term goals"
       },
       {
         "no": 13,
@@ -874,25 +874,25 @@ window.App = window.App || {};
         "no": 14,
         "label": "⑭",
         "hint": "it is imperative for the authorities to 后面接动词原形。",
-        "sample": "provide more accessible resources"
+        "sample": "create a disciplined learning environment"
       },
       {
         "no": 15,
         "label": "⑮",
         "hint": "第二个措施主体，用复数。",
-        "sample": "schools and the media"
+        "sample": "parents and teachers"
       },
       {
         "no": 16,
         "label": "⑯",
         "hint": "ought to 后面接动词原形。",
-        "sample": "create a supportive atmosphere"
+        "sample": "guide the young to set clear goals"
       },
       {
         "no": 17,
         "label": "⑰",
         "hint": "Only through ... can we 后面接动词短语。",
-        "sample": "embrace a more promising future"
+        "sample": "grow into self-disciplined and responsible adults"
       }
     ],
     "alt": {
@@ -946,86 +946,86 @@ window.App = window.App || {};
       {
         "no": 5,
         "label": "⑤",
-        "hint": "大多数人句的主语人群，用复数。下一句 not only 会复用它，必须同一个词。",
-        "sample": "undergraduates"
+        "hint": "大多数人句的主语人群，用复数。第四句 not only 会复用它，必须同一个词。",
+        "sample": "employees"
       },
       {
         "no": 6,
         "label": "⑥",
         "hint": "provide sb. with a platform to 后面接动词短语。",
-        "sample": "broaden their horizons"
+        "sample": "build trust with their colleagues"
       },
       {
         "no": 7,
         "label": "⑦",
         "hint": "举例句的主体，人或者群体。",
-        "sample": "a close friend of mine"
+        "sample": "a friend of mine"
       },
       {
         "no": 8,
         "label": "⑧",
         "hint": "对主体的补充说明，名词短语或同位语。",
-        "sample": "an undergraduate majoring in engineering"
+        "sample": "a project manager in a tech company"
       },
       {
         "no": 9,
         "label": "⑨",
         "hint": "主体做的事：谓语＋宾语，与 C 单复数一致。",
-        "sample": "spends an hour reading every day"
+        "sample": "admits openly when he is unsure about a plan"
       },
       {
         "no": 10,
         "label": "⑩",
         "hint": "which 从句的谓语部分，说明行为带来的好处，时态与 E 一致。",
-        "sample": "has noticeably improved his efficiency"
+        "sample": "has won him more respect from his team"
       },
       {
         "no": 11,
         "label": "⑪",
-        "hint": "not only does 主题词 improve 后面的对象，名词短语。主题词是复数时，does 改 do。",
-        "sample": "academic performance"
+        "hint": "not only does 后面 improve 的对象，名词短语。图表篇的主语是 this trend，图画篇是主题词。",
+        "sample": "team efficiency"
       },
       {
         "no": 12,
         "label": "⑫",
         "hint": "but it also enables 人群 to 后面的动词短语。主题词是复数时，it also enables 改 they also enable。",
-        "sample": "step out of their comfort zone"
+        "sample": "work together with less suspicion"
       },
       {
         "no": 13,
         "label": "⑬",
         "hint": "忽视主题词会失去的东西，名词短语，与 deprive ... of 搭配。",
-        "sample": "the very identity that distinguishes us"
+        "sample": "the mutual trust that holds a team together"
       },
       {
         "no": 14,
         "label": "⑭",
         "hint": "is of great importance to 后面的对象，名词短语。",
-        "sample": "personal growth"
+        "sample": "a healthy working environment"
       },
       {
         "no": 15,
         "label": "⑮",
         "hint": "it is imperative for the authorities to 后面接动词原形。",
-        "sample": "provide more accessible resources"
+        "sample": "set up transparent communication channels"
       },
       {
         "no": 16,
         "label": "⑯",
         "hint": "第二个措施主体，用复数。",
-        "sample": "schools and the media"
+        "sample": "managers and human resources departments"
       },
       {
         "no": 17,
         "label": "⑰",
         "hint": "ought to 后面接动词原形。",
-        "sample": "create a supportive atmosphere"
+        "sample": "reward honesty rather than concealment"
       },
       {
         "no": 18,
         "label": "⑱",
         "hint": "Only through ... can we 后面接动词短语。",
-        "sample": "embrace a more promising future"
+        "sample": "build a more open and trustworthy workplace"
       }
     ],
     "extra": ""
@@ -1071,14 +1071,14 @@ window.App = window.App || {};
       "这些数据揭示了一个更广泛的社会现实：近年来⑦正以惊人的速度发展壮大。"
     ],
     [
-      "在我看来，多种因素共同解释了①为何重要。",
-      "首先，大多数⑧认为，①会为他们提供更广阔的平台去⑨，这可能使他们在未来处于有利地位。",
+      "在我看来，多种因素共同解释了这一趋势为何重要。",
+      "首先，大多数⑧认为，这一趋势会为他们提供更广阔的平台去⑨，这可能使他们在未来处于有利地位。",
       "例如，⑩，⑪，⑫，这⑬。",
-      "因此，①不仅改善⑭，还使⑧能够⑮。",
+      "因此，这一趋势不仅改善⑭，还使⑧能够⑮。",
       "最重要的是，如果我们忽视①，就会剥夺子孙后代的⑯。"
     ],
     [
-      "总而言之，我们应牢记：①对⑰极为重要。",
+      "总而言之，我们应牢记：这一趋势对⑰极为重要。",
       "一方面，当务之急是有关部门⑱。",
       "另一方面，⑲应当⑳。",
       "只有通过所有人的共同努力，我们才能㉑。"
@@ -1091,14 +1091,14 @@ window.App = window.App || {};
       "这一格局反映了更广泛的社会现实：⑪。"
     ],
     [
-      "在我看来，多种因素共同解释了①为何重要。",
-      "首先，大多数⑫认为，①会为他们提供更广阔的平台去⑬，这可能使他们在未来处于有利地位。",
+      "在我看来，多种因素共同解释了这一趋势为何重要。",
+      "首先，大多数⑫认为，这一趋势会为他们提供更广阔的平台去⑬，这可能使他们在未来处于有利地位。",
       "例如，⑭，⑮，⑯，这⑰。",
-      "因此，①不仅改善⑱，还使⑫能够⑲。",
+      "因此，这一趋势不仅改善⑱，还使⑫能够⑲。",
       "最重要的是，如果我们忽视①，就会剥夺子孙后代的⑳。"
     ],
     [
-      "总而言之，我们应牢记：①对㉑极为重要。",
+      "总而言之，我们应牢记：这一趋势对㉑极为重要。",
       "一方面，当务之急是有关部门㉒。",
       "另一方面，㉓应当㉔。",
       "只有通过所有人的共同努力，我们才能㉕。"
@@ -1112,14 +1112,14 @@ window.App = window.App || {};
       "两幅图共同表明：⑪。"
     ],
     [
-      "在我看来，多种因素共同解释了①为何重要。",
-      "首先，大多数⑫认为，①会为他们提供更广阔的平台去⑬，这可能使他们在未来处于有利地位。",
+      "在我看来，多种因素共同解释了这一趋势为何重要。",
+      "首先，大多数⑫认为，这一趋势会为他们提供更广阔的平台去⑬，这可能使他们在未来处于有利地位。",
       "例如，⑭，⑮，⑯，这⑰。",
-      "因此，①不仅改善⑱，还使⑫能够⑲。",
+      "因此，这一趋势不仅改善⑱，还使⑫能够⑲。",
       "最重要的是，如果我们忽视①，就会剥夺子孙后代的⑳。"
     ],
     [
-      "总而言之，我们应牢记：①对㉑极为重要。",
+      "总而言之，我们应牢记：这一趋势对㉑极为重要。",
       "一方面，当务之急是有关部门㉒。",
       "另一方面，㉓应当㉔。",
       "只有通过所有人的共同努力，我们才能㉕。"

@@ -19,8 +19,8 @@ window.App = window.App || {};
     "use": "看到有年份的折线或柱状变化，先用这一篇。趋势向下时，同步替换 upward → downward、rose → declined。",
     "paragraphs": [
       "The line chart above traces the evolution of ① between ② and ③, a period that witnessed a steady upward trajectory. To be specific, the figure rose gradually from ④ to ⑤ before climbing markedly to ⑥. These statistics point to a broader social reality: ⑦ has been gaining momentum at a remarkable pace in recent years.",
-      "Several factors converge to account for this encouraging trend. First and foremost, ⑧, which has made ⑨ far more accessible to ordinary people. Furthermore, a growing number of ⑩ now regard ⑪ as integral to ⑫. Most importantly, were we to underestimate the value of ①, we would deprive ourselves of ⑬.",
-      "All in all, we should bear in mind that ① is not a mere option but a necessity. For one thing, it is imperative that the authorities ⑭. For another, ⑮ ought to throw their weight behind ⑯. Only through their joint efforts can we ⑰."
+      "Several factors, in my view, converge to explain why ① matters. To begin with, the majority of ⑧ believe that ① will provide them with a broader platform to ⑨, which may put them in a beneficial position in the future. For instance, ⑩, ⑪, ⑫, which ⑬. Consequently, ⑭. Most importantly, not only does ① improve ⑮, but it also enables ⑧ to ⑯.",
+      "All in all, we should bear in mind that ① is of great importance to ⑰. For one thing, it is imperative for the authorities to ⑱. For another, ⑲ ought to ⑳. Only through the joint efforts of all people can we ㉑."
     ],
     "blanks": [
       {
@@ -68,62 +68,86 @@ window.App = window.App || {};
       {
         "no": 8,
         "label": "⑧",
-        "hint": "原因一，写成一个完整分句（主语＋谓语），后面接 which 从句。",
-        "sample": "the government has channeled more funds into health education"
+        "hint": "大多数人句的主语人群，用复数。下一句 not only 会复用它，必须同一个词。",
+        "sample": "undergraduates"
       },
       {
         "no": 9,
         "label": "⑨",
-        "hint": "因此变得更容易获得的东西。",
-        "sample": "reliable medical knowledge"
+        "hint": "provide sb. with a platform to 后面接动词短语。",
+        "sample": "broaden their horizons"
       },
       {
         "no": 10,
         "label": "⑩",
-        "hint": "人群，用复数。",
-        "sample": "residents"
+        "hint": "举例句的主体，人或者群体。",
+        "sample": "a close friend of mine"
       },
       {
         "no": 11,
         "label": "⑪",
-        "hint": "被重视的对象，名词或动名词短语。",
-        "sample": "regular exercise and a balanced diet"
+        "hint": "对主体的补充说明，名词短语或同位语。",
+        "sample": "an undergraduate majoring in engineering"
       },
       {
         "no": 12,
         "label": "⑫",
-        "hint": "方面，与 integral to 搭配。",
-        "sample": "their physical and mental well-being"
+        "hint": "主体做的事：谓语＋宾语，与 C 单复数一致。",
+        "sample": "spends an hour reading every day"
       },
       {
         "no": 13,
         "label": "⑬",
-        "hint": "低估主题后会失去的东西，名词短语。",
-        "sample": "the very foundation of a fulfilling life"
+        "hint": "which 从句的谓语部分，说明行为带来的好处，时态与 E 一致。",
+        "sample": "has noticeably improved his efficiency"
       },
       {
         "no": 14,
         "label": "⑭",
-        "hint": "政府动作，动词原形（It is imperative that 后接虚拟语气）。",
-        "sample": "allocate more resources to community health services"
+        "hint": "Consequently 后的结果句主干，与 F 逻辑承接。",
+        "sample": "he now handles his tasks with greater confidence"
       },
       {
         "no": 15,
         "label": "⑮",
-        "hint": "第二个措施主体，复数。",
-        "sample": "media outlets"
+        "hint": "not only does 主题词 improve 后面的对象，名词短语。主题词是复数时，本句 does 改 do、it also enables 改 they also enable。",
+        "sample": "academic performance"
       },
       {
         "no": 16,
         "label": "⑯",
-        "hint": "该主体要大力支持的对象。",
-        "sample": "the spread of scientific health knowledge"
+        "hint": "but it also enables 人群 to 后面的动词短语。",
+        "sample": "step out of their comfort zone"
       },
       {
         "no": 17,
         "label": "⑰",
-        "hint": "目标，动词短语，与 we 搭配。",
-        "sample": "build a healthier and more harmonious society"
+        "hint": "is of great importance to 后面的对象，名词短语。",
+        "sample": "personal growth"
+      },
+      {
+        "no": 18,
+        "label": "⑱",
+        "hint": "it is imperative for the authorities to 后面接动词原形。",
+        "sample": "provide more accessible resources"
+      },
+      {
+        "no": 19,
+        "label": "⑲",
+        "hint": "第二个措施主体，用复数。",
+        "sample": "schools and the media"
+      },
+      {
+        "no": 20,
+        "label": "⑳",
+        "hint": "ought to 后面接动词原形。",
+        "sample": "create a supportive atmosphere"
+      },
+      {
+        "no": 21,
+        "label": "㉑",
+        "hint": "Only through ... can we 后面接动词短语。",
+        "sample": "embrace a more promising future"
       }
     ],
     "extra": ""
@@ -138,8 +162,8 @@ window.App = window.App || {};
     "use": "看到饼图、一年之内的柱状对比，用这一篇。全篇不出现 from...to...，只写占比与排序。",
     "paragraphs": [
       "The bar chart above delineates the distribution of ① in ②, with ③ occupying the largest share. To be specific, the proportions of ③, ④, ⑤ and ⑥ stand at ⑦, ⑧, ⑨ and ⑩ respectively. This pattern reflects a broader social reality: ⑪.",
-      "Several factors converge to account for this trend. First and foremost, ⑫, which opens up a broader platform for ⑬ to ⑭. Furthermore, ⑮ increasingly attach importance to ⑯. Most importantly, were we to underestimate the value of ①, we would lose sight of ⑰.",
-      "All in all, we should bear in mind that ① is not a mere option but a necessity. For one thing, it is imperative that the authorities ⑱. For another, ⑲ ought to throw their weight behind this cause. Only through their joint efforts can we ⑳."
+      "Several factors, in my view, converge to explain why ① matters. To begin with, the majority of ⑫ believe that ① will provide them with a broader platform to ⑬, which may put them in a beneficial position in the future. For instance, ⑭, ⑮, ⑯, which ⑰. Consequently, ⑱. Most importantly, not only do ① improve ⑲, but they also enable ⑫ to ⑳.",
+      "All in all, we should bear in mind that ① is of great importance to ㉑. For one thing, it is imperative for the authorities to ㉒. For another, ㉓ ought to ㉔. Only through the joint efforts of all people can we ㉕."
     ],
     "blanks": [
       {
@@ -211,56 +235,86 @@ window.App = window.App || {};
       {
         "no": 12,
         "label": "⑫",
-        "hint": "原因一，完整分句，后面接 which 从句。",
-        "sample": "public facilities have been improved considerably"
+        "hint": "大多数人句的主语人群，用复数。下一句 not only 会复用它，必须同一个词。",
+        "sample": "undergraduates"
       },
       {
         "no": 13,
         "label": "⑬",
-        "hint": "受益人群。",
-        "sample": "children"
+        "hint": "provide sb. with a platform to 后面接动词短语。",
+        "sample": "broaden their horizons"
       },
       {
         "no": 14,
         "label": "⑭",
-        "hint": "动词短语，与 open up a platform for sb. to 搭配。",
-        "sample": "explore the natural world"
+        "hint": "举例句的主体，人或者群体。",
+        "sample": "a close friend of mine"
       },
       {
         "no": 15,
         "label": "⑮",
-        "hint": "原因二的主体，用复数。",
-        "sample": "parents"
+        "hint": "对主体的补充说明，名词短语或同位语。",
+        "sample": "an undergraduate majoring in engineering"
       },
       {
         "no": 16,
         "label": "⑯",
-        "hint": "他们越来越重视的对象。",
-        "sample": "outdoor experience"
+        "hint": "主体做的事：谓语＋宾语，与 C 单复数一致。",
+        "sample": "spends an hour reading every day"
       },
       {
         "no": 17,
         "label": "⑰",
-        "hint": "低估主题后会忽略的东西。",
-        "sample": "the joy of a well-rounded childhood"
+        "hint": "which 从句的谓语部分，说明行为带来的好处，时态与 E 一致。",
+        "sample": "has noticeably improved his efficiency"
       },
       {
         "no": 18,
         "label": "⑱",
-        "hint": "政府动作，动词原形。",
-        "sample": "build more safe and accessible playgrounds"
+        "hint": "Consequently 后的结果句主干，与 F 逻辑承接。",
+        "sample": "he now handles his tasks with greater confidence"
       },
       {
         "no": 19,
         "label": "⑲",
-        "hint": "第二个措施主体，复数。",
-        "sample": "schools and communities"
+        "hint": "not only does 主题词 improve 后面的对象，名词短语。主题词是复数时，本句 does 改 do、it also enables 改 they also enable。",
+        "sample": "academic performance"
       },
       {
         "no": 20,
         "label": "⑳",
-        "hint": "目标，动词短语。",
-        "sample": "strike a balance between physical exercise and intellectual growth"
+        "hint": "but it also enables 人群 to 后面的动词短语。",
+        "sample": "step out of their comfort zone"
+      },
+      {
+        "no": 21,
+        "label": "㉑",
+        "hint": "is of great importance to 后面的对象，名词短语。",
+        "sample": "personal growth"
+      },
+      {
+        "no": 22,
+        "label": "㉒",
+        "hint": "it is imperative for the authorities to 后面接动词原形。",
+        "sample": "provide more accessible resources"
+      },
+      {
+        "no": 23,
+        "label": "㉓",
+        "hint": "第二个措施主体，用复数。",
+        "sample": "schools and the media"
+      },
+      {
+        "no": 24,
+        "label": "㉔",
+        "hint": "ought to 后面接动词原形。",
+        "sample": "create a supportive atmosphere"
+      },
+      {
+        "no": 25,
+        "label": "㉕",
+        "hint": "Only through ... can we 后面接动词短语。",
+        "sample": "embrace a more promising future"
       }
     ],
     "extra": ""
@@ -275,8 +329,8 @@ window.App = window.App || {};
     "use": "左右两幅图，无论静静、动静还是动动，都用这一篇；只换两幅图各自的主题词与数据。",
     "paragraphs": [
       "The chart on the left portrays ①, while the chart on the right delineates ②. To be specific, the proportions of ③, ④ and ⑤ stand at ⑥, ⑦ and ⑧ respectively. Notably, ⑨ tops the list of concerns at ⑩. The two charts jointly reveal that ⑪.",
-      "Several factors converge to account for this mixed picture. First and foremost, ⑫, which explains why ⑬. Furthermore, ⑭ has gradually ⑮. Most importantly, were we to ignore ⑯, we would expose the public to avoidable risks.",
-      "All in all, we should bear in mind that ① is not a mere option but a necessity. For one thing, it is imperative that the authorities ⑰. For another, ⑱ ought to ⑲. Only through their joint efforts can we ⑳."
+      "Several factors, in my view, converge to explain why ① matters. To begin with, the majority of ⑫ believe that ① will provide them with a broader platform to ⑬, which may put them in a beneficial position in the future. For instance, ⑭, ⑮, ⑯, which ⑰. Consequently, ⑱. Most importantly, not only do ① improve ⑲, but they also enable ⑫ to ⑳.",
+      "All in all, we should bear in mind that ① is of great importance to ㉑. For one thing, it is imperative for the authorities to ㉒. For another, ㉓ ought to ㉔. Only through the joint efforts of all people can we ㉕."
     ],
     "blanks": [
       {
@@ -348,56 +402,86 @@ window.App = window.App || {};
       {
         "no": 12,
         "label": "⑫",
-        "hint": "原因一，完整分句。",
-        "sample": "an ageing population has made round-the-clock care a pressing need"
+        "hint": "大多数人句的主语人群，用复数。下一句 not only 会复用它，必须同一个词。",
+        "sample": "undergraduates"
       },
       {
         "no": 13,
         "label": "⑬",
-        "hint": "被解释的现象。",
-        "sample": "robotic assistance is widely accepted"
+        "hint": "provide sb. with a platform to 后面接动词短语。",
+        "sample": "broaden their horizons"
       },
       {
         "no": 14,
         "label": "⑭",
-        "hint": "原因二主体（常写产业、技术、政策）。",
-        "sample": "manufacturers' relentless pursuit of innovation"
+        "hint": "举例句的主体，人或者群体。",
+        "sample": "a close friend of mine"
       },
       {
         "no": 15,
         "label": "⑮",
-        "hint": "过去分词，与 has gradually 构成现在完成时。",
-        "sample": "improved the reliability of such products"
+        "hint": "对主体的补充说明，名词短语或同位语。",
+        "sample": "an undergraduate majoring in engineering"
       },
       {
         "no": 16,
         "label": "⑯",
-        "hint": "不可忽视的隐患。",
-        "sample": "safety concerns"
+        "hint": "主体做的事：谓语＋宾语，与 C 单复数一致。",
+        "sample": "spends an hour reading every day"
       },
       {
         "no": 17,
         "label": "⑰",
-        "hint": "政府动作，动词原形。",
-        "sample": "formulate strict safety standards and supervise their implementation"
+        "hint": "which 从句的谓语部分，说明行为带来的好处，时态与 E 一致。",
+        "sample": "has noticeably improved his efficiency"
       },
       {
         "no": 18,
         "label": "⑱",
-        "hint": "第二个措施主体，复数。",
-        "sample": "enterprises and researchers"
+        "hint": "Consequently 后的结果句主干，与 F 逻辑承接。",
+        "sample": "he now handles his tasks with greater confidence"
       },
       {
         "no": 19,
         "label": "⑲",
-        "hint": "他们的动作，动词原形。",
-        "sample": "improve product quality and win public trust"
+        "hint": "not only does 主题词 improve 后面的对象，名词短语。主题词是复数时，本句 does 改 do、it also enables 改 they also enable。",
+        "sample": "academic performance"
       },
       {
         "no": 20,
         "label": "⑳",
-        "hint": "目标，动词短语。",
-        "sample": "ensure that technology truly serves the elderly"
+        "hint": "but it also enables 人群 to 后面的动词短语。",
+        "sample": "step out of their comfort zone"
+      },
+      {
+        "no": 21,
+        "label": "㉑",
+        "hint": "is of great importance to 后面的对象，名词短语。",
+        "sample": "personal growth"
+      },
+      {
+        "no": 22,
+        "label": "㉒",
+        "hint": "it is imperative for the authorities to 后面接动词原形。",
+        "sample": "provide more accessible resources"
+      },
+      {
+        "no": 23,
+        "label": "㉓",
+        "hint": "第二个措施主体，用复数。",
+        "sample": "schools and the media"
+      },
+      {
+        "no": 24,
+        "label": "㉔",
+        "hint": "ought to 后面接动词原形。",
+        "sample": "create a supportive atmosphere"
+      },
+      {
+        "no": 25,
+        "label": "㉕",
+        "hint": "Only through ... can we 后面接动词短语。",
+        "sample": "embrace a more promising future"
       }
     ],
     "extra": ""
@@ -412,8 +496,8 @@ window.App = window.App || {};
     "use": "画面里没有对话，只有环境、人物、动作与表情时，用这一篇；对话型见下一篇。",
     "paragraphs": [
       "As is symbolically depicted in the cartoon above, ① ② ③, ④, with ⑤. Simple as the drawing is, it conveys a truth that cannot be overstated: ⑥ is indispensable to ⑦.",
-      "Several factors, in my view, converge to explain why ⑥ matters. To begin with, ⑧, which connects ⑨ with ⑩. What is more, ⑪ not only ⑫ but also ⑬. Most importantly, were we to turn a blind eye to ⑥, we would deprive future generations of ⑭.",
-      "In summary, due attention must be paid to ⑥ by both individuals and society. For one thing, it is imperative that the authorities ⑮. For another, schools and the media ought to ⑯. Only by pooling the efforts of all sectors of society can we ⑰."
+      "Several factors, in my view, converge to explain why ⑥ matters. To begin with, the majority of ⑧ believe that ⑥ will provide them with a broader platform to ⑨, which may put them in a beneficial position in the future. For instance, ⑩, ⑪, ⑫, which ⑬. Consequently, ⑭. Most importantly, not only does ⑥ improve ⑮, but it also enables ⑧ to ⑯.",
+      "All in all, we should bear in mind that ⑥ is of great importance to ⑰. For one thing, it is imperative for the authorities to ⑱. For another, ⑲ ought to ⑳. Only through the joint efforts of all people can we ㉑."
     ],
     "blanks": [
       {
@@ -461,62 +545,86 @@ window.App = window.App || {};
       {
         "no": 8,
         "label": "⑧",
-        "hint": "原因一，完整分句。",
-        "sample": "festivals carry the collective memory of a nation"
+        "hint": "大多数人句的主语人群，用复数。下一句 not only 会复用它，必须同一个词。",
+        "sample": "undergraduates"
       },
       {
         "no": 9,
         "label": "⑨",
-        "hint": "被连接的对象一。",
-        "sample": "the young"
+        "hint": "provide sb. with a platform to 后面接动词短语。",
+        "sample": "broaden their horizons"
       },
       {
         "no": 10,
         "label": "⑩",
-        "hint": "被连接的对象二。",
-        "sample": "their cultural roots"
+        "hint": "举例句的主体，人或者群体。",
+        "sample": "a close friend of mine"
       },
       {
         "no": 11,
         "label": "⑪",
-        "hint": "原因二主体，与 not only...but also... 搭配。",
-        "sample": "such activities"
+        "hint": "对主体的补充说明，名词短语或同位语。",
+        "sample": "an undergraduate majoring in engineering"
       },
       {
         "no": 12,
         "label": "⑫",
-        "hint": "好处一，动词原形。",
-        "sample": "strengthen physical fitness"
+        "hint": "主体做的事：谓语＋宾语，与 C 单复数一致。",
+        "sample": "spends an hour reading every day"
       },
       {
         "no": 13,
         "label": "⑬",
-        "hint": "好处二，动词原形。",
-        "sample": "foster a sense of belonging"
+        "hint": "which 从句的谓语部分，说明行为带来的好处，时态与 E 一致。",
+        "sample": "has noticeably improved his efficiency"
       },
       {
         "no": 14,
         "label": "⑭",
-        "hint": "失去的东西，名词短语。",
-        "sample": "the very identity that distinguishes us"
+        "hint": "Consequently 后的结果句主干，与 F 逻辑承接。",
+        "sample": "he now handles his tasks with greater confidence"
       },
       {
         "no": 15,
         "label": "⑮",
-        "hint": "政府动作，动词原形。",
-        "sample": "allocate more resources to the protection of intangible heritage"
+        "hint": "not only does 主题词 improve 后面的对象，名词短语。主题词是复数时，本句 does 改 do、it also enables 改 they also enable。",
+        "sample": "academic performance"
       },
       {
         "no": 16,
         "label": "⑯",
-        "hint": "学校与媒体的动作，动词原形。",
-        "sample": "encourage the young to experience traditional customs firsthand"
+        "hint": "but it also enables 人群 to 后面的动词短语。",
+        "sample": "step out of their comfort zone"
       },
       {
         "no": 17,
         "label": "⑰",
-        "hint": "目标，动词短语，与 we 搭配。",
-        "sample": "keep our cultural heritage alive"
+        "hint": "is of great importance to 后面的对象，名词短语。",
+        "sample": "personal growth"
+      },
+      {
+        "no": 18,
+        "label": "⑱",
+        "hint": "it is imperative for the authorities to 后面接动词原形。",
+        "sample": "provide more accessible resources"
+      },
+      {
+        "no": 19,
+        "label": "⑲",
+        "hint": "第二个措施主体，用复数。",
+        "sample": "schools and the media"
+      },
+      {
+        "no": 20,
+        "label": "⑳",
+        "hint": "ought to 后面接动词原形。",
+        "sample": "create a supportive atmosphere"
+      },
+      {
+        "no": 21,
+        "label": "㉑",
+        "hint": "Only through ... can we 后面接动词短语。",
+        "sample": "embrace a more promising future"
       }
     ],
     "extra": ""
@@ -531,8 +639,8 @@ window.App = window.App || {};
     "use": "画面里有两个或多个人物在说话，用这一篇；不要直引原话，一律转述成 that 从句。",
     "paragraphs": [
       "As is symbolically depicted in the cartoon above, ① ② ③, ④. One remarks that ⑤; the other, however, contends that ⑥. Simple as the drawing is, it conveys a truth that cannot be overstated: ⑦ is of vital importance to ⑧.",
-      "Several factors, in my view, converge to explain why ⑦ matters. To begin with, ⑨, which explains why ⑩. What is more, ⑪ tend to ⑫ when ⑬. Most importantly, were we to ⑭, we would ⑮.",
-      "In summary, due attention must be paid to ⑦ by both individuals and society. For one thing, it is imperative that the authorities ⑯. For another, ⑰ ought to ⑱. Only by pooling the efforts of all sectors of society can we embrace a more open-minded and inclusive world."
+      "Several factors, in my view, converge to explain why ⑦ matters. To begin with, the majority of ⑨ believe that ⑦ will provide them with a broader platform to ⑩, which may put them in a beneficial position in the future. For instance, ⑪, ⑫, ⑬, which ⑭. Consequently, ⑮. Most importantly, not only does ⑦ improve ⑯, but it also enables ⑨ to ⑰.",
+      "All in all, we should bear in mind that ⑦ is of great importance to ⑱. For one thing, it is imperative for the authorities to ⑲. For another, ⑳ ought to ㉑. Only through the joint efforts of all people can we ㉒."
     ],
     "blanks": [
       {
@@ -586,62 +694,86 @@ window.App = window.App || {};
       {
         "no": 9,
         "label": "⑨",
-        "hint": "原因一，完整分句。",
-        "sample": "students' horizons are broadened by subjects beyond their own field"
+        "hint": "大多数人句的主语人群，用复数。下一句 not only 会复用它，必须同一个词。",
+        "sample": "undergraduates"
       },
       {
         "no": 10,
         "label": "⑩",
-        "hint": "被解释的现象。",
-        "sample": "such lectures deserve a place on campus"
+        "hint": "provide sb. with a platform to 后面接动词短语。",
+        "sample": "broaden their horizons"
       },
       {
         "no": 11,
         "label": "⑪",
-        "hint": "原因二主体，用复数。",
-        "sample": "young people"
+        "hint": "举例句的主体，人或者群体。",
+        "sample": "a close friend of mine"
       },
       {
         "no": 12,
         "label": "⑫",
-        "hint": "动词短语，与 tend to 搭配。",
-        "sample": "benefit from exposure to unfamiliar ideas"
+        "hint": "对主体的补充说明，名词短语或同位语。",
+        "sample": "an undergraduate majoring in engineering"
       },
       {
         "no": 13,
         "label": "⑬",
-        "hint": "条件状语从句（when 引导）。",
-        "sample": "they step out of their comfort zone"
+        "hint": "主体做的事：谓语＋宾语，与 C 单复数一致。",
+        "sample": "spends an hour reading every day"
       },
       {
         "no": 14,
         "label": "⑭",
-        "hint": "错误做法，动词短语。",
-        "sample": "dismiss whatever lies beyond our own major"
+        "hint": "which 从句的谓语部分，说明行为带来的好处，时态与 E 一致。",
+        "sample": "has noticeably improved his efficiency"
       },
       {
         "no": 15,
         "label": "⑮",
-        "hint": "后果，动词短语。",
-        "sample": "shut ourselves off from a wider world"
+        "hint": "Consequently 后的结果句主干，与 F 逻辑承接。",
+        "sample": "he now handles his tasks with greater confidence"
       },
       {
         "no": 16,
         "label": "⑯",
-        "hint": "政府或学校动作，动词原形。",
-        "sample": "encourage interdisciplinary learning on campus"
+        "hint": "not only does 主题词 improve 后面的对象，名词短语。主题词是复数时，本句 does 改 do、it also enables 改 they also enable。",
+        "sample": "academic performance"
       },
       {
         "no": 17,
         "label": "⑰",
-        "hint": "第二个措施主体，用复数。",
-        "sample": "teachers and student organizations"
+        "hint": "but it also enables 人群 to 后面的动词短语。",
+        "sample": "step out of their comfort zone"
       },
       {
         "no": 18,
         "label": "⑱",
-        "hint": "他们的动作，动词原形。",
-        "sample": "organize more accessible and diverse lectures"
+        "hint": "is of great importance to 后面的对象，名词短语。",
+        "sample": "personal growth"
+      },
+      {
+        "no": 19,
+        "label": "⑲",
+        "hint": "it is imperative for the authorities to 后面接动词原形。",
+        "sample": "provide more accessible resources"
+      },
+      {
+        "no": 20,
+        "label": "⑳",
+        "hint": "第二个措施主体，用复数。",
+        "sample": "schools and the media"
+      },
+      {
+        "no": 21,
+        "label": "㉑",
+        "hint": "ought to 后面接动词原形。",
+        "sample": "create a supportive atmosphere"
+      },
+      {
+        "no": 22,
+        "label": "㉒",
+        "hint": "Only through ... can we 后面接动词短语。",
+        "sample": "embrace a more promising future"
       }
     ],
     "extra": ""
@@ -656,8 +788,8 @@ window.App = window.App || {};
     "use": "左右两幅对比图用这一篇；若是一幅图画加一张图表，把首段换成下方的替换句即可，二、三段不动。",
     "paragraphs": [
       "The two cartoons, when placed side by side, present a thought-provoking contrast: ①, whereas ②. Simple as the drawings are, they convey a truth that cannot be overstated: ③.",
-      "Several factors, in my view, converge to explain why ③ matters. To begin with, ④, which ⑤. What is more, ⑥ not only ⑦ but also ⑧. Most importantly, were we to ⑨, we would ⑩.",
-      "In summary, due attention must be paid to ③ by both individuals and society. For one thing, it is imperative that ⑪. For another, ⑫ ought to ⑬. Only by pooling the efforts of all sectors of society can we ⑭."
+      "Several factors, in my view, converge to explain why ③ matters. To begin with, the majority of ④ believe that ③ will provide them with a broader platform to ⑤, which may put them in a beneficial position in the future. For instance, ⑥, ⑦, ⑧, which ⑨. Consequently, ⑩. Most importantly, not only does ③ improve ⑪, but it also enables ④ to ⑫.",
+      "All in all, we should bear in mind that ③ is of great importance to ⑬. For one thing, it is imperative for the authorities to ⑭. For another, ⑮ ought to ⑯. Only through the joint efforts of all people can we ⑰."
     ],
     "blanks": [
       {
@@ -681,68 +813,86 @@ window.App = window.App || {};
       {
         "no": 4,
         "label": "④",
-        "hint": "原因一，完整分句。",
-        "sample": "self-discipline determines how efficiently we use our time"
+        "hint": "大多数人句的主语人群，用复数。下一句 not only 会复用它，必须同一个词。",
+        "sample": "undergraduates"
       },
       {
         "no": 5,
         "label": "⑤",
-        "hint": "它带来的结果，动词短语。",
-        "sample": "separates those who make steady progress from those who merely drift"
+        "hint": "provide sb. with a platform to 后面接动词短语。",
+        "sample": "broaden their horizons"
       },
       {
         "no": 6,
         "label": "⑥",
-        "hint": "原因二主体。",
-        "sample": "a disciplined routine"
+        "hint": "举例句的主体，人或者群体。",
+        "sample": "a close friend of mine"
       },
       {
         "no": 7,
         "label": "⑦",
-        "hint": "好处一，动词原形。",
-        "sample": "keep us focused on long-term goals"
+        "hint": "对主体的补充说明，名词短语或同位语。",
+        "sample": "an undergraduate majoring in engineering"
       },
       {
         "no": 8,
         "label": "⑧",
-        "hint": "好处二，动词原形。",
-        "sample": "free us from endless distractions"
+        "hint": "主体做的事：谓语＋宾语，与 C 单复数一致。",
+        "sample": "spends an hour reading every day"
       },
       {
         "no": 9,
         "label": "⑨",
-        "hint": "错误做法，动词短语。",
-        "sample": "surrender to instant gratification"
+        "hint": "which 从句的谓语部分，说明行为带来的好处，时态与 E 一致。",
+        "sample": "has noticeably improved his efficiency"
       },
       {
         "no": 10,
         "label": "⑩",
-        "hint": "后果，动词短语。",
-        "sample": "find ourselves left behind in an increasingly competitive world"
+        "hint": "Consequently 后的结果句主干，与 F 逻辑承接。",
+        "sample": "he now handles his tasks with greater confidence"
       },
       {
         "no": 11,
         "label": "⑪",
-        "hint": "措施一，写“谁＋做什么”，动词用原形。",
-        "sample": "students set realistic schedules for themselves"
+        "hint": "not only does 主题词 improve 后面的对象，名词短语。主题词是复数时，本句 does 改 do、it also enables 改 they also enable。",
+        "sample": "academic performance"
       },
       {
         "no": 12,
         "label": "⑫",
-        "hint": "措施二主体，用复数。",
-        "sample": "parents and teachers"
+        "hint": "but it also enables 人群 to 后面的动词短语。",
+        "sample": "step out of their comfort zone"
       },
       {
         "no": 13,
         "label": "⑬",
-        "hint": "他们的动作，动词原形。",
-        "sample": "guide the young towards healthy daily habits"
+        "hint": "is of great importance to 后面的对象，名词短语。",
+        "sample": "personal growth"
       },
       {
         "no": 14,
         "label": "⑭",
-        "hint": "目标，动词短语。",
-        "sample": "grow into self-reliant and responsible adults"
+        "hint": "it is imperative for the authorities to 后面接动词原形。",
+        "sample": "provide more accessible resources"
+      },
+      {
+        "no": 15,
+        "label": "⑮",
+        "hint": "第二个措施主体，用复数。",
+        "sample": "schools and the media"
+      },
+      {
+        "no": 16,
+        "label": "⑯",
+        "hint": "ought to 后面接动词原形。",
+        "sample": "create a supportive atmosphere"
+      },
+      {
+        "no": 17,
+        "label": "⑰",
+        "hint": "Only through ... can we 后面接动词短语。",
+        "sample": "embrace a more promising future"
       }
     ],
     "alt": {
@@ -765,8 +915,8 @@ window.App = window.App || {};
     "use": "题干给一段英文、要求评论作者观点时，用这一篇；先把原文改写，再表态，最后照搬通用二三段。",
     "paragraphs": [
       "Nowadays, ① has become a subject of widespread concern. The author maintains that ②. ③",
-      "Several factors converge to account for the value of ④. First and foremost, ⑤, for it ⑥. Furthermore, ⑦. Most importantly, were we to ⑧, we would eventually ⑨.",
-      "All in all, we should bear in mind that ④ matters more than ⑩. For one thing, it is imperative that ⑪. For another, ⑫ ought to ⑬. Only through their joint efforts can we ⑭."
+      "Several factors, in my view, converge to explain why ④ matters. To begin with, the majority of ⑤ believe that ④ will provide them with a broader platform to ⑥, which may put them in a beneficial position in the future. For instance, ⑦, ⑧, ⑨, which ⑩. Consequently, ⑪. Most importantly, not only does ④ improve ⑫, but it also enables ⑤ to ⑬.",
+      "All in all, we should bear in mind that ④ is of great importance to ⑭. For one thing, it is imperative for the authorities to ⑮. For another, ⑯ ought to ⑰. Only through the joint efforts of all people can we ⑱."
     ],
     "blanks": [
       {
@@ -796,62 +946,86 @@ window.App = window.App || {};
       {
         "no": 5,
         "label": "⑤",
-        "hint": "原因一，完整分句。",
-        "sample": "admitting what we do not know is the first step towards genuine expertise"
+        "hint": "大多数人句的主语人群，用复数。下一句 not only 会复用它，必须同一个词。",
+        "sample": "undergraduates"
       },
       {
         "no": 6,
         "label": "⑥",
-        "hint": "它带来的结果，动词短语。",
-        "sample": "leaves room for learning and correction"
+        "hint": "provide sb. with a platform to 后面接动词短语。",
+        "sample": "broaden their horizons"
       },
       {
         "no": 7,
         "label": "⑦",
-        "hint": "原因二，完整分句（可写他人或社会的反应）。",
-        "sample": "colleagues and clients are more likely to trust those who speak frankly"
+        "hint": "举例句的主体，人或者群体。",
+        "sample": "a close friend of mine"
       },
       {
         "no": 8,
         "label": "⑧",
-        "hint": "错误做法，动词短语。",
-        "sample": "conceal our doubts behind overconfidence"
+        "hint": "对主体的补充说明，名词短语或同位语。",
+        "sample": "an undergraduate majoring in engineering"
       },
       {
         "no": 9,
         "label": "⑨",
-        "hint": "后果，动词短语。",
-        "sample": "damage the very credibility we seek to protect"
+        "hint": "主体做的事：谓语＋宾语，与 C 单复数一致。",
+        "sample": "spends an hour reading every day"
       },
       {
         "no": 10,
         "label": "⑩",
-        "hint": "与④形成对比的对象。",
-        "sample": "a flawless facade"
+        "hint": "which 从句的谓语部分，说明行为带来的好处，时态与 E 一致。",
+        "sample": "has noticeably improved his efficiency"
       },
       {
         "no": 11,
         "label": "⑪",
-        "hint": "机构动作，动词原形。",
-        "sample": "institutions cultivate a culture in which admitting mistakes is respectable"
+        "hint": "Consequently 后的结果句主干，与 F 逻辑承接。",
+        "sample": "he now handles his tasks with greater confidence"
       },
       {
         "no": 12,
         "label": "⑫",
-        "hint": "措施二主体。",
-        "sample": "individuals"
+        "hint": "not only does 主题词 improve 后面的对象，名词短语。主题词是复数时，本句 does 改 do、it also enables 改 they also enable。",
+        "sample": "academic performance"
       },
       {
         "no": 13,
         "label": "⑬",
-        "hint": "他们的动作，动词原形。",
-        "sample": "replace boastful claims with candid communication"
+        "hint": "but it also enables 人群 to 后面的动词短语。",
+        "sample": "step out of their comfort zone"
       },
       {
         "no": 14,
         "label": "⑭",
-        "hint": "目标，动词短语。",
-        "sample": "build relationships founded on mutual trust"
+        "hint": "is of great importance to 后面的对象，名词短语。",
+        "sample": "personal growth"
+      },
+      {
+        "no": 15,
+        "label": "⑮",
+        "hint": "it is imperative for the authorities to 后面接动词原形。",
+        "sample": "provide more accessible resources"
+      },
+      {
+        "no": 16,
+        "label": "⑯",
+        "hint": "第二个措施主体，用复数。",
+        "sample": "schools and the media"
+      },
+      {
+        "no": 17,
+        "label": "⑰",
+        "hint": "ought to 后面接动词原形。",
+        "sample": "create a supportive atmosphere"
+      },
+      {
+        "no": 18,
+        "label": "⑱",
+        "hint": "Only through ... can we 后面接动词短语。",
+        "sample": "embrace a more promising future"
       }
     ],
     "extra": ""
@@ -890,138 +1064,146 @@ window.App = window.App || {};
 
   /* 逐句中文翻译，与 paragraphs 的句子一一对应（按 .!? + 空格大写 / 句末切分） */
   const ZH = {
-    'tpl-01': [
-      [
-        '上图折线图呈现了①在②到③期间的演变，这一时期呈现出稳步上升的态势。',
-        '具体而言，该数值从④逐步升至⑤，随后又显著攀升至⑥。',
-        '这些数据揭示了一个更广泛的社会现实：近年来⑦正以惊人的速度发展壮大。'
-      ],
-      [
-        '多种因素共同促成了这一令人鼓舞的趋势。',
-        '首先，⑧，这使得⑨对普通人来说变得容易获得得多。',
-        '此外，越来越多⑩如今把⑪视为⑫不可或缺的一部分。',
-        '最重要的是，如果我们低估①的价值，就会让自己失去⑬。'
-      ],
-      [
-        '总而言之，我们应牢记：①不是可有可无的选项，而是必需品。',
-        '一方面，当务之急是有关部门⑭。',
-        '另一方面，⑮应当大力支持⑯。',
-        '只有通过各方的共同努力，我们才能⑰。'
-      ]
+  "tpl-01": [
+    [
+      "上图折线图呈现了①在②到③期间的演变，这一时期呈现出稳步上升的态势。",
+      "具体而言，该数值从④逐步升至⑤，随后又显著攀升至⑥。",
+      "这些数据揭示了一个更广泛的社会现实：近年来⑦正以惊人的速度发展壮大。"
     ],
-    'tpl-02': [
-      [
-        '上图柱状图勾勒了②年①的分布，其中③占比最大。',
-        '具体而言，③、④、⑤和⑥的比例分别为⑦、⑧、⑨和⑩。',
-        '这一格局反映了更广泛的社会现实：⑪。'
-      ],
-      [
-        '多种因素共同促成了这一趋势。',
-        '首先，⑫，这为⑬⑭开辟了更广阔的平台。',
-        '此外，⑮越来越重视⑯。',
-        '最重要的是，如果我们低估①的价值，就会忽视⑰。'
-      ],
-      [
-        '总而言之，我们应牢记：①不是可有可无的选项，而是必需品。',
-        '一方面，当务之急是有关部门⑱。',
-        '另一方面，⑲应当大力支持这一事业。',
-        '只有通过各方的共同努力，我们才能⑳。'
-      ]
+    [
+      "在我看来，多种因素共同解释了①为何重要。",
+      "首先，大多数⑧认为，①会为他们提供更广阔的平台去⑨，这可能使他们在未来处于有利地位。",
+      "例如，⑩，⑪，⑫，这⑬。",
+      "因此，⑭。",
+      "最重要的是，①不仅改善⑮，还使⑧能够⑯。"
     ],
-    'tpl-03': [
-      [
-        '左图描绘了①，而右图勾勒了②。',
-        '具体而言，③、④和⑤的比例分别为⑥、⑦和⑧。',
-        '值得注意的是，⑨以⑩位居关注度榜首。',
-        '两幅图共同表明：⑪。'
-      ],
-      [
-        '多种因素共同解释了这一复杂的图景。',
-        '首先，⑫，这解释了为什么⑬。',
-        '此外，⑭已逐渐⑮。',
-        '最重要的是，如果我们忽视⑯，就会让公众暴露在本可避免的风险之中。'
-      ],
-      [
-        '总而言之，我们应牢记：①不是可有可无的选项，而是必需品。',
-        '一方面，当务之急是有关部门⑰。',
-        '另一方面，⑱应当⑲。',
-        '只有通过他们的共同努力，我们才能⑳。'
-      ]
-    ],
-    'tpl-04': [
-      [
-        '如上图漫画象征性描绘的那样，① ② ③，④，并伴有⑤。',
-        '尽管画面简单，它传达的道理却怎么强调都不为过：⑥对⑦不可或缺。'
-      ],
-      [
-        '在我看来，多种因素共同解释了⑥为何重要。',
-        '首先，⑧，这把⑨与⑩联系起来。',
-        '此外，⑪不仅⑫，而且⑬。',
-        '最重要的是，如果我们对⑥视而不见，就会剥夺子孙后代的⑭。'
-      ],
-      [
-        '总之，个人和社会都必须对⑥给予应有的重视。',
-        '一方面，当务之急是有关部门⑮。',
-        '另一方面，学校和媒体应当⑯。',
-        '只有汇聚社会各界的努力，我们才能⑰。'
-      ]
-    ],
-    'tpl-05': [
-      [
-        '如上图漫画象征性描绘的那样，① ② ③，④。',
-        '一个人说⑤；然而另一个人主张⑥。',
-        '尽管画面简单，它传达的道理却怎么强调都不为过：⑦对⑧至关重要。'
-      ],
-      [
-        '在我看来，多种因素共同解释了⑦为何重要。',
-        '首先，⑨，这解释了为什么⑩。',
-        '此外，当⑬时，⑪往往⑫。',
-        '最重要的是，如果我们⑭，就会⑮。'
-      ],
-      [
-        '总之，个人和社会都必须对⑦给予应有的重视。',
-        '一方面，当务之急是有关部门⑯。',
-        '另一方面，⑰应当⑱。',
-        '只有汇聚社会各界的努力，我们才能拥抱一个更开放、更包容的世界。'
-      ]
-    ],
-    'tpl-06': [
-      [
-        '两幅漫画并置时呈现出引人深思的对比：①，而②。',
-        '尽管画面简单，它们传达的道理却怎么强调都不为过：③。'
-      ],
-      [
-        '在我看来，多种因素共同解释了③为何重要。',
-        '首先，④，这⑤。',
-        '此外，⑥不仅⑦，而且⑧。',
-        '最重要的是，如果我们⑨，就会⑩。'
-      ],
-      [
-        '总之，个人和社会都必须对③给予应有的重视。',
-        '一方面，当务之急是⑪。',
-        '另一方面，⑫应当⑬。',
-        '只有汇聚社会各界的努力，我们才能⑭。'
-      ]
-    ],
-    'tpl-07': [
-      [
-        '如今，①已成为广受关注的话题。',
-        '作者认为②。③'
-      ],
-      [
-        '多种因素共同说明了④的价值。',
-        '首先，⑤，因为它⑥。',
-        '此外，⑦。',
-        '最重要的是，如果我们⑧，最终就会⑨。'
-      ],
-      [
-        '总而言之，我们应牢记：④比⑩更重要。',
-        '一方面，当务之急是⑪。',
-        '另一方面，⑫应当⑬。',
-        '只有通过各方的共同努力，我们才能⑭。'
-      ]
+    [
+      "总而言之，我们应牢记：①对⑰极为重要。",
+      "一方面，当务之急是有关部门⑱。",
+      "另一方面，⑲应当⑳。",
+      "只有通过所有人的共同努力，我们才能㉑。"
     ]
-  };
+  ],
+  "tpl-02": [
+    [
+      "上图柱状图勾勒了②年①的分布，其中③占比最大。",
+      "具体而言，③、④、⑤和⑥的比例分别为⑦、⑧、⑨和⑩。",
+      "这一格局反映了更广泛的社会现实：⑪。"
+    ],
+    [
+      "在我看来，多种因素共同解释了①为何重要。",
+      "首先，大多数⑫认为，①会为他们提供更广阔的平台去⑬，这可能使他们在未来处于有利地位。",
+      "例如，⑭，⑮，⑯，这⑰。",
+      "因此，⑱。",
+      "最重要的是，①不仅改善⑲，还使⑫能够⑳。"
+    ],
+    [
+      "总而言之，我们应牢记：①对㉑极为重要。",
+      "一方面，当务之急是有关部门㉒。",
+      "另一方面，㉓应当㉔。",
+      "只有通过所有人的共同努力，我们才能㉕。"
+    ]
+  ],
+  "tpl-03": [
+    [
+      "左图描绘了①，而右图勾勒了②。",
+      "具体而言，③、④和⑤的比例分别为⑥、⑦和⑧。",
+      "值得注意的是，⑨以⑩位居关注度榜首。",
+      "两幅图共同表明：⑪。"
+    ],
+    [
+      "在我看来，多种因素共同解释了①为何重要。",
+      "首先，大多数⑫认为，①会为他们提供更广阔的平台去⑬，这可能使他们在未来处于有利地位。",
+      "例如，⑭，⑮，⑯，这⑰。",
+      "因此，⑱。",
+      "最重要的是，①不仅改善⑲，还使⑫能够⑳。"
+    ],
+    [
+      "总而言之，我们应牢记：①对㉑极为重要。",
+      "一方面，当务之急是有关部门㉒。",
+      "另一方面，㉓应当㉔。",
+      "只有通过所有人的共同努力，我们才能㉕。"
+    ]
+  ],
+  "tpl-04": [
+    [
+      "如上图漫画象征性描绘的那样，① ② ③，④，并伴有⑤。",
+      "尽管画面简单，它传达的道理却怎么强调都不为过：⑥对⑦不可或缺。"
+    ],
+    [
+      "在我看来，多种因素共同解释了⑥为何重要。",
+      "首先，大多数⑧认为，⑥会为他们提供更广阔的平台去⑨，这可能使他们在未来处于有利地位。",
+      "例如，⑩，⑪，⑫，这⑬。",
+      "因此，⑭。",
+      "最重要的是，⑥不仅改善⑮，还使⑧能够⑯。"
+    ],
+    [
+      "总而言之，我们应牢记：⑥对⑰极为重要。",
+      "一方面，当务之急是有关部门⑱。",
+      "另一方面，⑲应当⑳。",
+      "只有通过所有人的共同努力，我们才能㉑。"
+    ]
+  ],
+  "tpl-05": [
+    [
+      "如上图漫画象征性描绘的那样，① ② ③，④。",
+      "一个人说⑤；然而另一个人主张⑥。",
+      "尽管画面简单，它传达的道理却怎么强调都不为过：⑦对⑧至关重要。"
+    ],
+    [
+      "在我看来，多种因素共同解释了⑦为何重要。",
+      "首先，大多数⑨认为，⑦会为他们提供更广阔的平台去⑩，这可能使他们在未来处于有利地位。",
+      "例如，⑪，⑫，⑬，这⑭。",
+      "因此，⑮。",
+      "最重要的是，⑦不仅改善⑯，还使⑨能够⑰。"
+    ],
+    [
+      "总而言之，我们应牢记：⑦对⑱极为重要。",
+      "一方面，当务之急是有关部门⑲。",
+      "另一方面，⑳应当㉑。",
+      "只有通过所有人的共同努力，我们才能㉒。"
+    ]
+  ],
+  "tpl-06": [
+    [
+      "两幅漫画并置时呈现出引人深思的对比：①，而②。",
+      "尽管画面简单，它们传达的道理却怎么强调都不为过：③。"
+    ],
+    [
+      "在我看来，多种因素共同解释了③为何重要。",
+      "首先，大多数④认为，③会为他们提供更广阔的平台去⑤，这可能使他们在未来处于有利地位。",
+      "例如，⑥，⑦，⑧，这⑨。",
+      "因此，⑩。",
+      "最重要的是，③不仅改善⑪，还使④能够⑫。"
+    ],
+    [
+      "总而言之，我们应牢记：③对⑬极为重要。",
+      "一方面，当务之急是有关部门⑭。",
+      "另一方面，⑮应当⑯。",
+      "只有通过所有人的共同努力，我们才能⑰。"
+    ]
+  ],
+  "tpl-07": [
+    [
+      "如今，①已成为广受关注的话题。",
+      "作者认为②。",
+      "③（表态句：按你选的立场，写完全同意、强烈反对或部分同意。）"
+    ],
+    [
+      "在我看来，多种因素共同解释了④为何重要。",
+      "首先，大多数⑤认为，④会为他们提供更广阔的平台去⑥，这可能使他们在未来处于有利地位。",
+      "例如，⑦，⑧，⑨，这⑩。",
+      "因此，⑪。",
+      "最重要的是，④不仅改善⑫，还使⑤能够⑬。"
+    ],
+    [
+      "总而言之，我们应牢记：④对⑭极为重要。",
+      "一方面，当务之急是有关部门⑮。",
+      "另一方面，⑯应当⑰。",
+      "只有通过所有人的共同努力，我们才能⑱。"
+    ]
+  ]
+};
 
   App.templates = {
     list: TEMPLATES,

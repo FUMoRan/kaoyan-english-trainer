@@ -19,7 +19,7 @@ window.App = window.App || {};
     "use": "看到有年份的折线或柱状变化，先用这一篇。趋势向下时，同步替换 upward → downward、rose → declined。",
     "paragraphs": [
       "The line chart above traces the evolution of ① between ② and ③, a period that witnessed a steady upward trajectory. To be specific, the figure rose gradually from ④ to ⑤ before climbing markedly to ⑥. These statistics point to a broader social reality: ⑦ has been gaining momentum at a remarkable pace in recent years.",
-      "Several factors, in my view, converge to explain why ① matters. To begin with, the majority of ⑧ believe that ① will provide them with a broader platform to ⑨, which may put them in a beneficial position in the future. For instance, ⑩, ⑪, ⑫, which ⑬. Consequently, ⑭. Most importantly, not only does ① improve ⑮, but it also enables ⑧ to ⑯.",
+      "Several factors, in my view, converge to explain why ① matters. To begin with, the majority of ⑧ believe that ① will provide them with a broader platform to ⑨, which may put them in a beneficial position in the future. For instance, ⑩, ⑪, ⑫, which ⑬. Consequently, not only does ① improve ⑭, but it also enables ⑧ to ⑮. Most importantly, were we to ignore ①, we would deprive future generations of ⑯.",
       "All in all, we should bear in mind that ① is of great importance to ⑰. For one thing, it is imperative for the authorities to ⑱. For another, ⑲ ought to ⑳. Only through the joint efforts of all people can we ㉑."
     ],
     "blanks": [
@@ -104,20 +104,20 @@ window.App = window.App || {};
       {
         "no": 14,
         "label": "⑭",
-        "hint": "Consequently 后的结果句主干，与 F 逻辑承接。",
-        "sample": "he now handles his tasks with greater confidence"
+        "hint": "not only does 主题词 improve 后面的对象，名词短语。主题词是复数时，does 改 do。",
+        "sample": "academic performance"
       },
       {
         "no": 15,
         "label": "⑮",
-        "hint": "not only does 主题词 improve 后面的对象，名词短语。主题词是复数时，本句 does 改 do、it also enables 改 they also enable。",
-        "sample": "academic performance"
+        "hint": "but it also enables 人群 to 后面的动词短语。主题词是复数时，it also enables 改 they also enable。",
+        "sample": "step out of their comfort zone"
       },
       {
         "no": 16,
         "label": "⑯",
-        "hint": "but it also enables 人群 to 后面的动词短语。",
-        "sample": "step out of their comfort zone"
+        "hint": "忽视主题词会失去的东西，名词短语，与 deprive ... of 搭配。",
+        "sample": "the very identity that distinguishes us"
       },
       {
         "no": 17,
@@ -162,7 +162,7 @@ window.App = window.App || {};
     "use": "看到饼图、一年之内的柱状对比，用这一篇。全篇不出现 from...to...，只写占比与排序。",
     "paragraphs": [
       "The bar chart above delineates the distribution of ① in ②, with ③ occupying the largest share. To be specific, the proportions of ③, ④, ⑤ and ⑥ stand at ⑦, ⑧, ⑨ and ⑩ respectively. This pattern reflects a broader social reality: ⑪.",
-      "Several factors, in my view, converge to explain why ① matters. To begin with, the majority of ⑫ believe that ① will provide them with a broader platform to ⑬, which may put them in a beneficial position in the future. For instance, ⑭, ⑮, ⑯, which ⑰. Consequently, ⑱. Most importantly, not only do ① improve ⑲, but they also enable ⑫ to ⑳.",
+      "Several factors, in my view, converge to explain why ① matters. To begin with, the majority of ⑫ believe that ① will provide them with a broader platform to ⑬, which may put them in a beneficial position in the future. For instance, ⑭, ⑮, ⑯, which ⑰. Consequently, not only do ① improve ⑱, but they also enable ⑫ to ⑲. Most importantly, were we to ignore ①, we would deprive future generations of ⑳.",
       "All in all, we should bear in mind that ① is of great importance to ㉑. For one thing, it is imperative for the authorities to ㉒. For another, ㉓ ought to ㉔. Only through the joint efforts of all people can we ㉕."
     ],
     "blanks": [
@@ -271,20 +271,20 @@ window.App = window.App || {};
       {
         "no": 18,
         "label": "⑱",
-        "hint": "Consequently 后的结果句主干，与 F 逻辑承接。",
-        "sample": "he now handles his tasks with greater confidence"
+        "hint": "not only does 主题词 improve 后面的对象，名词短语。主题词是复数时，does 改 do。",
+        "sample": "academic performance"
       },
       {
         "no": 19,
         "label": "⑲",
-        "hint": "not only does 主题词 improve 后面的对象，名词短语。主题词是复数时，本句 does 改 do、it also enables 改 they also enable。",
-        "sample": "academic performance"
+        "hint": "but it also enables 人群 to 后面的动词短语。主题词是复数时，it also enables 改 they also enable。",
+        "sample": "step out of their comfort zone"
       },
       {
         "no": 20,
         "label": "⑳",
-        "hint": "but it also enables 人群 to 后面的动词短语。",
-        "sample": "step out of their comfort zone"
+        "hint": "忽视主题词会失去的东西，名词短语，与 deprive ... of 搭配。",
+        "sample": "the very identity that distinguishes us"
       },
       {
         "no": 21,
@@ -329,7 +329,7 @@ window.App = window.App || {};
     "use": "左右两幅图，无论静静、动静还是动动，都用这一篇；只换两幅图各自的主题词与数据。",
     "paragraphs": [
       "The chart on the left portrays ①, while the chart on the right delineates ②. To be specific, the proportions of ③, ④ and ⑤ stand at ⑥, ⑦ and ⑧ respectively. Notably, ⑨ tops the list of concerns at ⑩. The two charts jointly reveal that ⑪.",
-      "Several factors, in my view, converge to explain why ① matters. To begin with, the majority of ⑫ believe that ① will provide them with a broader platform to ⑬, which may put them in a beneficial position in the future. For instance, ⑭, ⑮, ⑯, which ⑰. Consequently, ⑱. Most importantly, not only do ① improve ⑲, but they also enable ⑫ to ⑳.",
+      "Several factors, in my view, converge to explain why ① matters. To begin with, the majority of ⑫ believe that ① will provide them with a broader platform to ⑬, which may put them in a beneficial position in the future. For instance, ⑭, ⑮, ⑯, which ⑰. Consequently, not only do ① improve ⑱, but they also enable ⑫ to ⑲. Most importantly, were we to ignore ①, we would deprive future generations of ⑳.",
       "All in all, we should bear in mind that ① is of great importance to ㉑. For one thing, it is imperative for the authorities to ㉒. For another, ㉓ ought to ㉔. Only through the joint efforts of all people can we ㉕."
     ],
     "blanks": [
@@ -438,20 +438,20 @@ window.App = window.App || {};
       {
         "no": 18,
         "label": "⑱",
-        "hint": "Consequently 后的结果句主干，与 F 逻辑承接。",
-        "sample": "he now handles his tasks with greater confidence"
+        "hint": "not only does 主题词 improve 后面的对象，名词短语。主题词是复数时，does 改 do。",
+        "sample": "academic performance"
       },
       {
         "no": 19,
         "label": "⑲",
-        "hint": "not only does 主题词 improve 后面的对象，名词短语。主题词是复数时，本句 does 改 do、it also enables 改 they also enable。",
-        "sample": "academic performance"
+        "hint": "but it also enables 人群 to 后面的动词短语。主题词是复数时，it also enables 改 they also enable。",
+        "sample": "step out of their comfort zone"
       },
       {
         "no": 20,
         "label": "⑳",
-        "hint": "but it also enables 人群 to 后面的动词短语。",
-        "sample": "step out of their comfort zone"
+        "hint": "忽视主题词会失去的东西，名词短语，与 deprive ... of 搭配。",
+        "sample": "the very identity that distinguishes us"
       },
       {
         "no": 21,
@@ -496,7 +496,7 @@ window.App = window.App || {};
     "use": "画面里没有对话，只有环境、人物、动作与表情时，用这一篇；对话型见下一篇。",
     "paragraphs": [
       "As is symbolically depicted in the cartoon above, ① ② ③, ④, with ⑤. Simple as the drawing is, it conveys a truth that cannot be overstated: ⑥ is indispensable to ⑦.",
-      "Several factors, in my view, converge to explain why ⑥ matters. To begin with, the majority of ⑧ believe that ⑥ will provide them with a broader platform to ⑨, which may put them in a beneficial position in the future. For instance, ⑩, ⑪, ⑫, which ⑬. Consequently, ⑭. Most importantly, not only does ⑥ improve ⑮, but it also enables ⑧ to ⑯.",
+      "Several factors, in my view, converge to explain why ⑥ matters. To begin with, the majority of ⑧ believe that ⑥ will provide them with a broader platform to ⑨, which may put them in a beneficial position in the future. For instance, ⑩, ⑪, ⑫, which ⑬. Consequently, not only does ⑥ improve ⑭, but it also enables ⑧ to ⑮. Most importantly, were we to ignore ⑥, we would deprive future generations of ⑯.",
       "All in all, we should bear in mind that ⑥ is of great importance to ⑰. For one thing, it is imperative for the authorities to ⑱. For another, ⑲ ought to ⑳. Only through the joint efforts of all people can we ㉑."
     ],
     "blanks": [
@@ -581,20 +581,20 @@ window.App = window.App || {};
       {
         "no": 14,
         "label": "⑭",
-        "hint": "Consequently 后的结果句主干，与 F 逻辑承接。",
-        "sample": "he now handles his tasks with greater confidence"
+        "hint": "not only does 主题词 improve 后面的对象，名词短语。主题词是复数时，does 改 do。",
+        "sample": "academic performance"
       },
       {
         "no": 15,
         "label": "⑮",
-        "hint": "not only does 主题词 improve 后面的对象，名词短语。主题词是复数时，本句 does 改 do、it also enables 改 they also enable。",
-        "sample": "academic performance"
+        "hint": "but it also enables 人群 to 后面的动词短语。主题词是复数时，it also enables 改 they also enable。",
+        "sample": "step out of their comfort zone"
       },
       {
         "no": 16,
         "label": "⑯",
-        "hint": "but it also enables 人群 to 后面的动词短语。",
-        "sample": "step out of their comfort zone"
+        "hint": "忽视主题词会失去的东西，名词短语，与 deprive ... of 搭配。",
+        "sample": "the very identity that distinguishes us"
       },
       {
         "no": 17,
@@ -639,7 +639,7 @@ window.App = window.App || {};
     "use": "画面里有两个或多个人物在说话，用这一篇；不要直引原话，一律转述成 that 从句。",
     "paragraphs": [
       "As is symbolically depicted in the cartoon above, ① ② ③, ④. One remarks that ⑤; the other, however, contends that ⑥. Simple as the drawing is, it conveys a truth that cannot be overstated: ⑦ is of vital importance to ⑧.",
-      "Several factors, in my view, converge to explain why ⑦ matters. To begin with, the majority of ⑨ believe that ⑦ will provide them with a broader platform to ⑩, which may put them in a beneficial position in the future. For instance, ⑪, ⑫, ⑬, which ⑭. Consequently, ⑮. Most importantly, not only does ⑦ improve ⑯, but it also enables ⑨ to ⑰.",
+      "Several factors, in my view, converge to explain why ⑦ matters. To begin with, the majority of ⑨ believe that ⑦ will provide them with a broader platform to ⑩, which may put them in a beneficial position in the future. For instance, ⑪, ⑫, ⑬, which ⑭. Consequently, not only does ⑦ improve ⑮, but it also enables ⑨ to ⑯. Most importantly, were we to ignore ⑦, we would deprive future generations of ⑰.",
       "All in all, we should bear in mind that ⑦ is of great importance to ⑱. For one thing, it is imperative for the authorities to ⑲. For another, ⑳ ought to ㉑. Only through the joint efforts of all people can we ㉒."
     ],
     "blanks": [
@@ -730,20 +730,20 @@ window.App = window.App || {};
       {
         "no": 15,
         "label": "⑮",
-        "hint": "Consequently 后的结果句主干，与 F 逻辑承接。",
-        "sample": "he now handles his tasks with greater confidence"
+        "hint": "not only does 主题词 improve 后面的对象，名词短语。主题词是复数时，does 改 do。",
+        "sample": "academic performance"
       },
       {
         "no": 16,
         "label": "⑯",
-        "hint": "not only does 主题词 improve 后面的对象，名词短语。主题词是复数时，本句 does 改 do、it also enables 改 they also enable。",
-        "sample": "academic performance"
+        "hint": "but it also enables 人群 to 后面的动词短语。主题词是复数时，it also enables 改 they also enable。",
+        "sample": "step out of their comfort zone"
       },
       {
         "no": 17,
         "label": "⑰",
-        "hint": "but it also enables 人群 to 后面的动词短语。",
-        "sample": "step out of their comfort zone"
+        "hint": "忽视主题词会失去的东西，名词短语，与 deprive ... of 搭配。",
+        "sample": "the very identity that distinguishes us"
       },
       {
         "no": 18,
@@ -788,7 +788,7 @@ window.App = window.App || {};
     "use": "左右两幅对比图用这一篇；若是一幅图画加一张图表，把首段换成下方的替换句即可，二、三段不动。",
     "paragraphs": [
       "The two cartoons, when placed side by side, present a thought-provoking contrast: ①, whereas ②. Simple as the drawings are, they convey a truth that cannot be overstated: ③.",
-      "Several factors, in my view, converge to explain why ③ matters. To begin with, the majority of ④ believe that ③ will provide them with a broader platform to ⑤, which may put them in a beneficial position in the future. For instance, ⑥, ⑦, ⑧, which ⑨. Consequently, ⑩. Most importantly, not only does ③ improve ⑪, but it also enables ④ to ⑫.",
+      "Several factors, in my view, converge to explain why ③ matters. To begin with, the majority of ④ believe that ③ will provide them with a broader platform to ⑤, which may put them in a beneficial position in the future. For instance, ⑥, ⑦, ⑧, which ⑨. Consequently, not only does ③ improve ⑩, but it also enables ④ to ⑪. Most importantly, were we to ignore ③, we would deprive future generations of ⑫.",
       "All in all, we should bear in mind that ③ is of great importance to ⑬. For one thing, it is imperative for the authorities to ⑭. For another, ⑮ ought to ⑯. Only through the joint efforts of all people can we ⑰."
     ],
     "blanks": [
@@ -849,20 +849,20 @@ window.App = window.App || {};
       {
         "no": 10,
         "label": "⑩",
-        "hint": "Consequently 后的结果句主干，与 F 逻辑承接。",
-        "sample": "he now handles his tasks with greater confidence"
+        "hint": "not only does 主题词 improve 后面的对象，名词短语。主题词是复数时，does 改 do。",
+        "sample": "academic performance"
       },
       {
         "no": 11,
         "label": "⑪",
-        "hint": "not only does 主题词 improve 后面的对象，名词短语。主题词是复数时，本句 does 改 do、it also enables 改 they also enable。",
-        "sample": "academic performance"
+        "hint": "but it also enables 人群 to 后面的动词短语。主题词是复数时，it also enables 改 they also enable。",
+        "sample": "step out of their comfort zone"
       },
       {
         "no": 12,
         "label": "⑫",
-        "hint": "but it also enables 人群 to 后面的动词短语。",
-        "sample": "step out of their comfort zone"
+        "hint": "忽视主题词会失去的东西，名词短语，与 deprive ... of 搭配。",
+        "sample": "the very identity that distinguishes us"
       },
       {
         "no": 13,
@@ -915,7 +915,7 @@ window.App = window.App || {};
     "use": "题干给一段英文、要求评论作者观点时，用这一篇；先把原文改写，再表态，最后照搬通用二三段。",
     "paragraphs": [
       "Nowadays, ① has become a subject of widespread concern. The author maintains that ②. ③",
-      "Several factors, in my view, converge to explain why ④ matters. To begin with, the majority of ⑤ believe that ④ will provide them with a broader platform to ⑥, which may put them in a beneficial position in the future. For instance, ⑦, ⑧, ⑨, which ⑩. Consequently, ⑪. Most importantly, not only does ④ improve ⑫, but it also enables ⑤ to ⑬.",
+      "Several factors, in my view, converge to explain why ④ matters. To begin with, the majority of ⑤ believe that ④ will provide them with a broader platform to ⑥, which may put them in a beneficial position in the future. For instance, ⑦, ⑧, ⑨, which ⑩. Consequently, not only does ④ improve ⑪, but it also enables ⑤ to ⑫. Most importantly, were we to ignore ④, we would deprive future generations of ⑬.",
       "All in all, we should bear in mind that ④ is of great importance to ⑭. For one thing, it is imperative for the authorities to ⑮. For another, ⑯ ought to ⑰. Only through the joint efforts of all people can we ⑱."
     ],
     "blanks": [
@@ -982,20 +982,20 @@ window.App = window.App || {};
       {
         "no": 11,
         "label": "⑪",
-        "hint": "Consequently 后的结果句主干，与 F 逻辑承接。",
-        "sample": "he now handles his tasks with greater confidence"
+        "hint": "not only does 主题词 improve 后面的对象，名词短语。主题词是复数时，does 改 do。",
+        "sample": "academic performance"
       },
       {
         "no": 12,
         "label": "⑫",
-        "hint": "not only does 主题词 improve 后面的对象，名词短语。主题词是复数时，本句 does 改 do、it also enables 改 they also enable。",
-        "sample": "academic performance"
+        "hint": "but it also enables 人群 to 后面的动词短语。主题词是复数时，it also enables 改 they also enable。",
+        "sample": "step out of their comfort zone"
       },
       {
         "no": 13,
         "label": "⑬",
-        "hint": "but it also enables 人群 to 后面的动词短语。",
-        "sample": "step out of their comfort zone"
+        "hint": "忽视主题词会失去的东西，名词短语，与 deprive ... of 搭配。",
+        "sample": "the very identity that distinguishes us"
       },
       {
         "no": 14,
@@ -1074,8 +1074,8 @@ window.App = window.App || {};
       "在我看来，多种因素共同解释了①为何重要。",
       "首先，大多数⑧认为，①会为他们提供更广阔的平台去⑨，这可能使他们在未来处于有利地位。",
       "例如，⑩，⑪，⑫，这⑬。",
-      "因此，⑭。",
-      "最重要的是，①不仅改善⑮，还使⑧能够⑯。"
+      "因此，①不仅改善⑭，还使⑧能够⑮。",
+      "最重要的是，如果我们忽视①，就会剥夺子孙后代的⑯。"
     ],
     [
       "总而言之，我们应牢记：①对⑰极为重要。",
@@ -1094,8 +1094,8 @@ window.App = window.App || {};
       "在我看来，多种因素共同解释了①为何重要。",
       "首先，大多数⑫认为，①会为他们提供更广阔的平台去⑬，这可能使他们在未来处于有利地位。",
       "例如，⑭，⑮，⑯，这⑰。",
-      "因此，⑱。",
-      "最重要的是，①不仅改善⑲，还使⑫能够⑳。"
+      "因此，①不仅改善⑱，还使⑫能够⑲。",
+      "最重要的是，如果我们忽视①，就会剥夺子孙后代的⑳。"
     ],
     [
       "总而言之，我们应牢记：①对㉑极为重要。",
@@ -1115,8 +1115,8 @@ window.App = window.App || {};
       "在我看来，多种因素共同解释了①为何重要。",
       "首先，大多数⑫认为，①会为他们提供更广阔的平台去⑬，这可能使他们在未来处于有利地位。",
       "例如，⑭，⑮，⑯，这⑰。",
-      "因此，⑱。",
-      "最重要的是，①不仅改善⑲，还使⑫能够⑳。"
+      "因此，①不仅改善⑱，还使⑫能够⑲。",
+      "最重要的是，如果我们忽视①，就会剥夺子孙后代的⑳。"
     ],
     [
       "总而言之，我们应牢记：①对㉑极为重要。",
@@ -1134,8 +1134,8 @@ window.App = window.App || {};
       "在我看来，多种因素共同解释了⑥为何重要。",
       "首先，大多数⑧认为，⑥会为他们提供更广阔的平台去⑨，这可能使他们在未来处于有利地位。",
       "例如，⑩，⑪，⑫，这⑬。",
-      "因此，⑭。",
-      "最重要的是，⑥不仅改善⑮，还使⑧能够⑯。"
+      "因此，⑥不仅改善⑭，还使⑧能够⑮。",
+      "最重要的是，如果我们忽视⑥，就会剥夺子孙后代的⑯。"
     ],
     [
       "总而言之，我们应牢记：⑥对⑰极为重要。",
@@ -1154,8 +1154,8 @@ window.App = window.App || {};
       "在我看来，多种因素共同解释了⑦为何重要。",
       "首先，大多数⑨认为，⑦会为他们提供更广阔的平台去⑩，这可能使他们在未来处于有利地位。",
       "例如，⑪，⑫，⑬，这⑭。",
-      "因此，⑮。",
-      "最重要的是，⑦不仅改善⑯，还使⑨能够⑰。"
+      "因此，⑦不仅改善⑮，还使⑨能够⑯。",
+      "最重要的是，如果我们忽视⑦，就会剥夺子孙后代的⑰。"
     ],
     [
       "总而言之，我们应牢记：⑦对⑱极为重要。",
@@ -1173,8 +1173,8 @@ window.App = window.App || {};
       "在我看来，多种因素共同解释了③为何重要。",
       "首先，大多数④认为，③会为他们提供更广阔的平台去⑤，这可能使他们在未来处于有利地位。",
       "例如，⑥，⑦，⑧，这⑨。",
-      "因此，⑩。",
-      "最重要的是，③不仅改善⑪，还使④能够⑫。"
+      "因此，③不仅改善⑩，还使④能够⑪。",
+      "最重要的是，如果我们忽视③，就会剥夺子孙后代的⑫。"
     ],
     [
       "总而言之，我们应牢记：③对⑬极为重要。",
@@ -1193,8 +1193,8 @@ window.App = window.App || {};
       "在我看来，多种因素共同解释了④为何重要。",
       "首先，大多数⑤认为，④会为他们提供更广阔的平台去⑥，这可能使他们在未来处于有利地位。",
       "例如，⑦，⑧，⑨，这⑩。",
-      "因此，⑪。",
-      "最重要的是，④不仅改善⑫，还使⑤能够⑬。"
+      "因此，④不仅改善⑪，还使⑤能够⑫。",
+      "最重要的是，如果我们忽视④，就会剥夺子孙后代的⑬。"
     ],
     [
       "总而言之，我们应牢记：④对⑭极为重要。",
